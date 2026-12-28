@@ -1,0 +1,3 @@
+# Not for the public repository nor for the source zip: see tools/publish.ps1.
+CLAUDE.md export-ignore
+docs export-ignore

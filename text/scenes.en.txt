@@ -1,0 +1,237 @@
+# The descriptions of the cutscenes: what happens in the game, milliseconds after it, and what to say. See src/core/describer.h.
+# not yet checked by a sighted person
+
+# The derby's presentation
+voice.500DF28.0 = Night, the stadium seen from afar.
+voice.50608C1.0 = Four drivers wave. The one on the right is Ben, in overalls and a black hood.
+voice.50C8CDE.0 = Ripburger, his back to us, watches the arena through a window.
+voice.5093F2B.0 = It is Mo, in a curly blonde wig and black clothes. She waves.
+voice.50F2B88.0 = Ripburger raises his fist.
+voice.51678F1.0 = The blue car came in through a gate and rammed Ben's. Inside, a blond man at the wheel and a huge dark-haired one.
+
+# Inside the cars
+car.1.0 = Ben at the wheel, in his black hood.
+car.1.short = Ben at the wheel.
+car.3.0 = Mo at the wheel, without the wig, in dark glasses.
+car.3.short = Mo at the wheel.
+car.5.0 = Two big men, squeezed into the blue car.
+car.5.short = The two men, in the blue car.
+car.2.0 = The two men, fallen on top of each other.
+
+# The end of the derby
+voice.2170FFA.0 = Ben's car is on top of the blue one, against the wall.
+room.142-59.0 = Ripburger at the window.
+voice.211F309.0 = Ben and Mo race towards each other.
+film.moeject.0 = Mo is thrown up!
+voice.772E02.0 = Ben runs, his overalls on fire.
+voice.789E35.0 = Behind him, the two cars burn in one big blaze.
+
+# The stadium's floor
+voice.61313B7.0 = From a balcony in the wall, two people talk to Ben; above them stands an armed guard.
+voice.7F6A34.0 = Smoke rises from the stadium, and a crowd runs from it.
+room.51-57.0 = The arena wall burns from end to end.
+room.57-58.1000 = The blond man tries to start the engine.
+voice.80EF9A.0 = The blue car comes on, and Ben runs to the orange car.
+film.bigblow.0 = The blue car drives through the fire and comes out on the other side, its tail in flames.
+film.nb_blow.0 = The blue car explodes.
+voice.89A0AB.0 = The glow of the fire lights Ripburger.
+
+# The last chase
+film.snsetrde.0 = Evening, purple sky. Ben and Mo ride together on the bike.
+film.showup1.0 = The front of an enormous yellow truck grows behind the bike.
+film.tinytruk.0 = The truck races on.
+film.ripshift.0 = Ripburger pulls a lever.
+film.fi_14_15.0 = The truck throws the bike up.
+film.fi_14_15.4300 = Ben clings to the front of the truck, the bike beside him.
+film.shefalls.0 = Mo slips off the bumper. Ben can't reach her.
+film.benhang.6500 = Behind the truck looms an immense cargo plane.
+film.tinyplne.0 = A huge plane catches the truck.
+film.shortopn.0 = The nose of the plane opens and comes down to the road like a ramp, throwing sparks.
+film.trkcrsh.0 = The road ends at a broken bridge. The truck falls into the gorge and explodes.
+film.trkcrsh.short = The truck falls into the gorge and explodes.
+film.into_fan.0 = Ben dives head first through the grille.
+film.fanstop.0 = Ben jams the cane in behind the grille, the fan stops, and he climbs in.
+film.moreach.0 = A hand grabs the truck's bumper.
+film.tc.0 = In the cab, Mo grabs Ripburger from behind.
+film.tc.2500 = The plane swallows the truck.
+film.tc.8300 = In the bumper a small door opens, and a machine gun comes out and fires.
+film.tc.12300 = Ben and the others dive behind some boxes. The bullets tear into the plane's controls.
+film.whip_pan.3000 = Ahead, a broken bridge.
+film.fulplane.0 = The plane runs off the broken bridge, falls into the gorge and explodes.
+film.fulplane.short = The plane falls into the gorge and explodes.
+film.scrapbot.3600 = The wheels fold up, and the plane slides on its belly, throwing sparks.
+film.cabstrug.0 = Ben and Ripburger fight over a pistol.
+film.burst.0 = The plane stops with its nose out over the edge of the bridge. The truck bursts through the nose and hangs in the air.
+film.burst.6000 = Ripburger is thrown out and clings to the front of the truck.
+film.killgull.0 = The machine gun in the bumper fires into the sky. Ripburger's coat hangs from its barrel.
+film.killgull.short = The machine gun fires into the sky.
+film.kr.0 = The machine gun folds away, with Ripburger's coat still caught on it.
+film.kr.2300 = Ripburger falls and holds on to the truck's licence plate. The plate comes off.
+film.kr.7300 = The plate says: can't beat a Corley. He falls into the gorge.
+film.teetburn.0 = The truck catches fire. The fire fills the plane, which falls into the gorge and explodes.
+film.teetburn.short = The plane catches fire, falls into the gorge and explodes.
+film.escpplne.0 = The bikers jump from the plane to the bridge.
+film.benburn.0 = The truck explodes. The fire sweeps through the plane and catches Ben. The plane falls into the gorge.
+film.benburn.short = The fire catches Ben, and the plane falls into the gorge.
+film.benescpe.0 = Ben gets on the bike. Flames shoot out of the exhaust.
+film.benescpe.6000 = The plane is on fire. The truck explodes.
+film.benescpe.10500 = Ben races ahead of the fire. The plane falls, and the bike leaps out through the flames.
+
+# The arrival at the hideout
+room.95-53.0 = The mouth of an enormous plane, with dark figures inside. Headlights come on over Ben.
+room.93-97.0 = Ben lies on the ground, his arms and legs tied by ropes to four motorcycles.
+
+# Over the abyss
+room.173-150.0 = Ripburger hangs from the bumper. Beyond, Mo, in the mouth of the plane.
+film.introd_8.0 = A sky of purple clouds, with the LucasArts logo. The view sinks to a road in a canyon of red rock.
+film.introd_8.43200 = In a limousine:
+film.credits.5500 = A group of bikers catches up with the white limousine, which floats above the road, and passes on both sides.
+film.credits.13800 = One of them jumps over the limousine and crushes its hood ornament, a golden cupid.
+film.credits.19500 = Corley, a thin old man with white hair, leans out of the window. Ripburger is tall and gray, with a long chin.
+film.credits.34000 = The limousine speeds up after the bikes.
+film.credits.50000 = Ben, leading the group: a huge man with a broad chin, a black quiff, round dark glasses and a leather jacket. The title appears: Full Throttle.
+film.ks_x.0 = By the desert road stands a wooden bar, the Kick Stand. Inside, bikers drink and play cards.
+film.ks_1.12600 = Ben is at the counter, a glass in his hand. Outside, the white limousine stops in front of the bar. In the back seat, Corley and Ripburger.
+film.squint.0 = Ben frowns.
+film.ks_11.0 = Ripburger, in the limo.
+film.ks_111.8800 = At the bar, Ben and Corley laugh.
+film.intro4.0 = From the limousine, a thug watches Ripburger and Ben.
+film.ks_v.43700 = Someone knocks Ben down with a plank to the head. Ripburger checks his pocket watch.
+film.ks_v.56200 = Corley chats to a Polecat.
+film.ks_v.77100 = Ripburger comes back.
+film.realride.0 = Ben starts the engine. Fire shoots from the exhausts, and the bike tears away from the bar in a cloud of dust.
+film.realride.17900 = The bike comes closer.
+film.realride.21800 = In Ben's glasses, a bike appears.
+film.dazed.19300 = Ben is lying on his back on the road, hurt.
+film.dazed.22900 = His eyes open and close. The sky grows dark. His nose is cut, and his leg is bleeding.
+film.dazed.34900 = A flash.
+film.vision.0 = A blurred picture: someone with round glasses and a black mask. It clears: a person with red hair, in a gas mask.
+film.mwc.5100 = Night. Ben starts his bike. Fire shoots from the exhausts and catches a cable hanging beside the workshop.
+film.mwc.12000 = He rides away, leaving a trail of fire on the path.
+film.mwc.17800 = Mo watches him go, unsmiling. The burning cable snaps and falls behind her.
+film.boluskil.0 = Mo works in the workshop, her back to the door. Outside, a fat thug in a green tie gets a pistol ready and smiles.
+film.boluskil.7800 = He comes in. Mo sees his reflection in a toaster and presses a button.
+film.boluskil.12000 = The man vanishes from the reflection and lands in the junk below. Ben races along the road.
+film.boluskil.23000 = Mo searches him.
+film.boluskil.34000 = Ripburger's limousine arrives.
+film.ntreact.0 = Ben's eyes go wide.
+film.barkdog.0 = A huge white dog with red eyes barks.
+film.barkdog.short = The dog barks at Ben.
+film.burstdog.0 = The dog's face bursts out of the junk, all teeth, and lunges.
+film.burstdog.short = The dog bursts out of the junk.
+film.showsmrk.0 = Ben smiles.
+film.2009_10.4200 = Ben sits on his bike, repaired.
+film.snapfoto.4400 = A hidden camera.
+film.rip_kill.3400 = Through the camera, shot by shot: Ripburger beats Corley with his cane, again and again.
+film.flinch.0 = The camera drops.
+film.ces_nite.0 = Night. Far away on the empty road, Ben's bike appears. He comes closer.
+film.niteride.0 = Ben rides on through the night.
+film.om.0 = In Ben's glasses the back of a truck appears. Ben overtakes it.
+film.om.15500 = Ahead, on another bike, rides Mo, in dark glasses. She looks back, speeds up and is gone, leaving white smoke.
+film.om.25500 = Ben is left behind, alone on the road.
+film.om.42600 = The truck passes Ben. The driver, who has a long beard, looks at him in the mirror.
+film.om.59600 = Someone sees the road through electronic goggles. A green dot appears, with the words: lone bike.
+film.om.67200 = Two yellow bikes with pointed noses come from behind Ben and pass him.
+film.om.75800 = The electronic goggles again: now the truck appears.
+film.om.83000 = In the truck's mirror appear three yellow bikes. The driver smiles and speeds up.
+film.om.93000 = A biker with a bandaged face fires a bomb, which sticks to the truck's engine.
+film.om.101000 = One of the bikes stops across the road.
+film.om.107300 = In the gorge, an explosion brings down the bridge.
+film.om.113800 = The truck lies tipped over on the road, a yellow pool beside it. The bikers examine it.
+film.bc.0 = Ben speeds along the road, smiling.
+film.bc.7000 = He lifts the front of the bike and rides on the back wheel.
+film.bc.13000 = Ben looks scared. The front wheel is gone.
+film.bc.19200 = The front of the bike hits the road, throwing sparks. It catches fire and slides off the road, trailing black smoke.
+film.offgogg.0 = Ben takes off the goggles.
+film.jg.0 = Ben passes the mink ranch and rides on.
+film.jg.7500 = He touches a panel on the bike and shoots ahead, leaving white smoke.
+film.jg.14500 = The bike jumps off the broken bridge and flies over the gorge, blue flames in its exhausts.
+film.jg.21500 = It lands on the other side and skids to a stop.
+film.nitefade.0 = Ben rides on. Night falls.
+film.nitefade.11500 = In his glasses, orange lights on the horizon. The sky turns red.
+film.gr_win.0 = The Cavefish race through the cave, wearing electronic goggles.
+film.gr_win.5000 = One of them runs up the ramp, flies and explodes against the roof. Another falls off the road.
+film.gr_win.9900 = Ben rides off, towing the ramp.
+film.gr_los.0 = The Cavefish race through the cave, wearing electronic goggles. Ben looks back, his teeth clenched.
+film.gr_los.13200 = Their goggles show a word: ramp.
+film.gr_los.short = The goggles of the Cavefish show a word: ramp.
+film.mo_fume.0 = Mo is furious.
+room.0-69.0 = Screen saver: on a monitor, models of vehicles turn slowly. Any key goes back to the game.
+thing.554.0 = The trailer tips over and stands on its end. The fertilizer spreads and covers the road from side to side.
+road.15.0 = The ranch, from above. A blue car waits there, the blond man at its window. Ben rides past, and the car follows.
+road.16.0 = Ben rides over the fertilizer and raises a yellow cloud. In the blue car, the two can no longer see the road.
+room.13-144.0 = The blue car has crashed against the rocks, the two standing beside it. A white car stops next to them.
+
+# The bar, the trailer and Mo's workshop
+room.6-92.0 = The bike, up close. The key is not in the ignition.
+room.1-16.0 = Ben is lying in a workshop.
+voice.1FFDA02.900 = The person takes off the mask: it is a woman.
+room.21-24.0 = Ben's boot breaks the door in. Todd falls unconscious by the wall.
+room.21-24.short = Ben's boot breaks the door in.
+room.18-29.0 = A platform comes down from the workshop, with Mo and the bike.
+voice.2E1ECEC.5500 = Miranda gets into a blue car behind the house and drives away.
+
+# The gas tower and the junkyard
+room.76-20.1000 = A police hovercraft with searchlights flies to the tower.
+room.78-26.0 = Ben flees through the gate, under fire.
+voice.18DDE20.2800 = The hovercraft lands at the foot of the tower.
+room.86-76.0 = The hovercraft is left empty, beside the ladder.
+voice.6118F4D.1900 = Ben runs to Mo's house. From the horizon comes another hovercraft, which passes low over the town.
+room.28-91.1000 = Ben runs across the yard, the dog behind him, and climbs onto the scrap.
+
+# The roadblock
+room.29-41.0 = Ahead, lights and searchlights: police hovercrafts block the road.
+voice.623F8DB.1200 = Ben turns round and heads for the town.
+voice.625EFDE.2100 = The hovercrafts rise and fly to the tower. Ben leaves town by the road, now clear.
+room.20-41.0 = The lights of the roadblock shine ahead. Ben stops the bike.
+voice.628AD90.2300 = He turns round and heads for the town.
+
+# The murder
+room.121-31.0 = Ben stops the bike beside two Polecats, at the roadside.
+room.31-32.10500 = Corley, white-haired, comes out of the stone washroom and relieves himself against the wall.
+room.34-32.0 = Corley is lying on the ground, covered in blood.
+voice.1AB41EE.1500 = He raises the cane.
+room.32-157.1000 = Ben looks round the corner of the wall.
+
+# Miranda and the truck
+room.115-116.3000 = Ben stops in the dark, by a dumpster.
+voice.28527FF.3400 = Miranda holds out a strip of cards to Ben, which unfolds down to his knee.
+room.107-115.500 = The truck drives off down the road.
+room.115-42.0 = Ben is huddled in the dark, beside the engine.
+voice.5D04F58.1900 = The truck stops.
+voice.5DD3BED.1200 = The truck drives on.
+room.42-191.0 = It is day. The truck stands in front of a barn, and Emmet is working on the engine. Ben comes out from behind the cab.
+room.190-43.0 = Emmet drives the truck away.
+
+# The ranch and the cave
+voice.CD473A.900 = Another bike comes out from behind a red rock and speeds down the road. Ben runs to his own and follows.
+room.43-171.0 = A blue car stops in front of the ranch.
+room.13-47.0 = A piece of the rock opens like a door. Ben rides in, and it closes.
+
+# The plane of the Vultures
+room.51-52.0 = Ben rides up to a dark field, with skulls on stakes. A skeleton hangs from a post.
+room.0-94.500 = Inside the plane. Ben is tied up, and Mo looks at the photos with tears in her eyes.
+
+# The shareholders' meeting
+voice.424AF33.2400 = Ripburger speaks from a pulpit, on a stage with big screens.
+voice.43000FD.1800 = On the big screen, a small silver van. He raises his arms.
+voice.3E337F9.900 = The van is back on the screen.
+voice.6302427.1400 = Ben runs off down the corridor.
+voice.3C43F51.3400 = The film burns, and the screen turns white.
+voice.3CD2453.3200 = A red-haired woman looks at the projector: the film hangs out of it in loose strips.
+voice.51969F0.3500 = On the big screen: Ripburger strikes Corley with his cane.
+voice.51969F0.9800 = Then Corley's huge face.
+voice.531829F.2000 = Mo climbs to the lectern and takes Ripburger's place.
+voice.536A4F7.1400 = On the monitor, Ripburger flees down a corridor.
+voice.5370D2A.3700 = Ben comes out of the factory. Far off, a yellow truck drives away.
+voice.53E2182.1600 = Ben walks onto the stage.
+
+# The end
+scene.174.3000 = Ben climbs down off the truck, swings under it and gets into the plane.
+room.1-74.0 = A funeral.
+voice.2CC0A25.1800 = Mo and Ben, in mourning, stand among friends beside the coffin.
+room.74-126.0 = Mo and Ben on the back seat of a car.
+voice.2C30D6F.900 = Ben's seat is empty.
+room.126-153.1200 = Ben rides away on his bike, alone, towards the sunset.
+names.end.18000 = The LucasArts logo.
+names.end.36000 = On the empty road appears a little yellow bunny, hopping after Ben. Then another, and another, a whole band of them.

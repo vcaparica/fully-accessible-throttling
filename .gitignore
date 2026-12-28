@@ -1,0 +1,9 @@
+build*/
+extracted/
+sessions/
+dist/
+__pycache__/
+.superpowers/
+*.cmake.log
+rec.exe
+rec.obj

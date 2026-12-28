@@ -1,0 +1,28 @@
+Fully Accessible Throttling uses these works. Their full licences are in the folder A11y\licences.
+
+Tolk, by Davy Kager. GNU Lesser General Public License, version 3.
+Used unchanged as a separate file, Tolk.dll, which you may replace with your own build.
+Source: https://github.com/dkager/tolk, commit e5149f0cb6ef9b941673017e0e7b7c409e485fbe.
+Licence: Tolk-LICENSE.txt, which adds to the GNU General Public License, version 3: GPL-3.txt
+
+NVDA Controller Client, by NV Access. GNU Lesser General Public License, version 2.1.
+Used unchanged as nvdaControllerClient32.dll, which you may replace with your own build.
+Source: https://github.com/nvaccess/nvda, folder extras/controllerClient.
+Licence: Tolk-LICENSE-NVDA.txt
+
+MinHook, by Tsuda Kageyu. BSD 2-clause licence.
+Built into version.dll.
+Licence: MinHook-LICENSE.txt
+
+doctest, by Viktor Kirilov. MIT licence.
+Used only to test the mod. It is in the source code and not in the installed mod.
+Source: https://github.com/doctest/doctest. Licence: third_party/doctest/LICENSE.txt in the source code.
+
+Fully Accessible Throttling itself, by vcaparica. MIT licence.
+Licence: FullyAccessibleThrottling-LICENSE.txt
+
+Thanks to Lirin, whose The Secret of Monkey Island Access showed the way and is the example this mod is
+based on, and to the ScummVM project, whose work made it possible to understand the game's scripts.
+No code or text was taken from either.
+
+The Russian texts follow the fan translation by ENPY (enpy.net), which the mod does not contain.

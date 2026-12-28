@@ -1,0 +1,237 @@
+# Les descriptions des scènes : ce qui se passe dans le jeu, les millisecondes après, et ce qu'il faut dire. Voir src/core/describer.h.
+# not yet checked by a sighted person
+
+# La présentation du derby
+voice.500DF28.0 = La nuit, le stade vu de loin.
+voice.50608C1.0 = Quatre pilotes font signe. Celui de droite est Ben, en combinaison et cagoule noire.
+voice.50C8CDE.0 = Ripburger, de dos, regarde l'arène par une fenêtre.
+voice.5093F2B.0 = C'est Mo, en perruque blonde bouclée et vêtements noirs. Elle fait signe.
+voice.50F2B88.0 = Ripburger lève le poing.
+voice.51678F1.0 = La voiture bleue est entrée par une porte et a percuté celle de Ben. Dedans, un blond au volant et un énorme brun.
+
+# Dans les voitures
+car.1.0 = Ben au volant, en cagoule noire.
+car.1.short = Ben au volant.
+car.3.0 = Mo au volant, sans la perruque, en lunettes noires.
+car.3.short = Mo au volant.
+car.5.0 = Deux costauds, serrés dans la voiture bleue.
+car.5.short = Les deux hommes, dans la voiture bleue.
+car.2.0 = Les deux hommes, tombés l'un sur l'autre.
+
+# La fin du derby
+voice.2170FFA.0 = La voiture de Ben est sur la bleue, contre le mur.
+room.142-59.0 = Ripburger à la fenêtre.
+voice.211F309.0 = Ben et Mo foncent l'un vers l'autre.
+film.moeject.0 = Mo est éjectée !
+voice.772E02.0 = Ben court, sa combinaison en feu.
+voice.789E35.0 = Derrière lui, les deux voitures brûlent en un grand brasier.
+
+# Le sol du stade
+voice.61313B7.0 = D'un balcon dans le mur, deux personnes parlent à Ben ; au-dessus d'elles, un garde armé.
+voice.7F6A34.0 = De la fumée monte du stade, et une foule s'enfuit.
+room.51-57.0 = Le mur de l'arène brûle d'un bout à l'autre.
+room.57-58.1000 = Le blond essaie de démarrer.
+voice.80EF9A.0 = La voiture bleue avance, et Ben court vers la voiture orange.
+film.bigblow.0 = La voiture bleue traverse le feu et ressort de l'autre côté, l'arrière en flammes.
+film.nb_blow.0 = La voiture bleue explose.
+voice.89A0AB.0 = La lueur du feu éclaire Ripburger.
+
+# La dernière poursuite
+film.snsetrde.0 = Le soir, ciel violet. Ben et Mo roulent ensemble sur la moto.
+film.showup1.0 = L'avant d'un énorme camion jaune grandit derrière la moto.
+film.tinytruk.0 = Le camion fonce toujours.
+film.ripshift.0 = Ripburger tire un levier.
+film.fi_14_15.0 = Le camion projette la moto en l'air.
+film.fi_14_15.4300 = Ben s'accroche à l'avant du camion, la moto à côté de lui.
+film.shefalls.0 = Mo glisse du pare-chocs. Ben la manque.
+film.benhang.6500 = Derrière le camion surgit un immense avion-cargo.
+film.tinyplne.0 = Un énorme avion rattrape le camion.
+film.shortopn.0 = Le nez de l'avion s'ouvre et descend sur la route comme une rampe, dans une gerbe d'étincelles.
+film.trkcrsh.0 = La route finit sur un pont brisé. Le camion tombe dans la gorge et explose.
+film.trkcrsh.short = Le camion tombe dans la gorge et explose.
+film.into_fan.0 = Ben plonge tête la première dans la grille.
+film.fanstop.0 = Ben coince la canne derrière la grille, le ventilateur s'arrête, et il entre.
+film.moreach.0 = Une main agrippe le pare-chocs du camion.
+film.tc.0 = Dans la cabine, Mo saisit Ripburger par-derrière.
+film.tc.2500 = L'avion avale le camion.
+film.tc.8300 = Dans le pare-chocs, une trappe s'ouvre ; une mitrailleuse en sort et tire.
+film.tc.12300 = Ben et les autres plongent derrière des caisses. Les balles criblent les commandes de l'avion.
+film.whip_pan.3000 = Devant, un pont brisé.
+film.fulplane.0 = L'avion dépasse le pont brisé, tombe dans la gorge et explose.
+film.fulplane.short = L'avion tombe dans la gorge et explose.
+film.scrapbot.3600 = Les roues se replient, et l'avion glisse sur le ventre, dans une gerbe d'étincelles.
+film.cabstrug.0 = Ben dispute un pistolet à Ripburger.
+film.burst.0 = L'avion s'arrête, le nez au-delà du bord du pont. Le camion crève le nez et pend dans le vide.
+film.burst.6000 = Ripburger est éjecté et s'accroche à l'avant du camion.
+film.killgull.0 = La mitrailleuse du pare-chocs tire vers le ciel. Le manteau de Ripburger pend au canon.
+film.killgull.short = La mitrailleuse tire vers le ciel.
+film.kr.0 = La mitrailleuse se replie, le manteau de Ripburger encore pris dessus.
+film.kr.2300 = Ripburger tombe et se retient à la plaque du camion. Elle se détache.
+film.kr.7300 = La plaque dit : personne ne peut battre Corley. Il tombe dans la gorge.
+film.teetburn.0 = Le camion prend feu. Le feu envahit l'avion, qui tombe dans la gorge et explose.
+film.teetburn.short = L'avion prend feu, tombe dans la gorge et explose.
+film.escpplne.0 = Les motards sautent de l'avion sur le pont.
+film.benburn.0 = Le camion explose. Le feu traverse l'avion et rattrape Ben. L'avion tombe dans la gorge.
+film.benburn.short = Le feu rattrape Ben, et l'avion tombe dans la gorge.
+film.benescpe.0 = Ben enfourche la moto. Des flammes jaillissent du pot.
+film.benescpe.6000 = L'avion est en feu. Le camion explose.
+film.benescpe.10500 = Ben fonce devant le feu. L'avion tombe, et la moto bondit dehors à travers les flammes.
+
+# L'arrivée au repaire
+room.95-53.0 = La gueule d'un énorme avion, avec des silhouettes sombres dedans. Des phares s'allument sur Ben.
+room.93-97.0 = Ben est couché par terre, bras et jambes attachés par des cordes à quatre motos.
+
+# Au-dessus de l'abîme
+room.173-150.0 = Ripburger pend au pare-chocs. Plus loin, Mo, dans la gueule de l'avion.
+film.introd_8.0 = Un ciel de nuages violets, avec le logo LucasArts. La vue descend vers une route dans un canyon de roche rouge.
+film.introd_8.43200 = Dans une limousine :
+film.credits.5500 = Un groupe de motards rattrape la limousine blanche, qui flotte au-dessus de la route, et la double des deux côtés.
+film.credits.13800 = L'un d'eux saute par-dessus la limousine et écrase l'ornement du capot, un cupidon doré.
+film.credits.19500 = Corley, un vieil homme maigre aux cheveux blancs, se penche à la fenêtre. Ripburger est grand et grisonnant, au long menton.
+film.credits.34000 = La limousine accélère derrière les motos.
+film.credits.50000 = Ben, en tête du groupe : un homme énorme au menton large, avec une banane noire, des lunettes noires rondes et un blouson de cuir. Le titre apparaît : Full Throttle.
+film.ks_x.0 = Au bord de la route du désert, un bar en bois, le Kickstand. Dedans, des motards boivent et jouent aux cartes.
+film.ks_1.12600 = Ben est au comptoir, un verre à la main. Dehors, la limousine blanche s'arrête devant le bar. À l'arrière, Corley et Ripburger.
+film.squint.0 = Ben fronce les sourcils.
+film.ks_11.0 = Ripburger, dans la limo.
+film.ks_111.8800 = Au bar, Ben et Corley rient.
+film.intro4.0 = De la limousine, un homme de main observe Ripburger et Ben.
+film.ks_v.43700 = Quelqu'un assomme Ben d'un coup de planche sur la tête. Ripburger regarde sa montre de poche.
+film.ks_v.56200 = Corley bavarde.
+film.ks_v.77100 = Ripburger revient.
+film.realride.0 = Ben démarre. Du feu jaillit des pots, et la moto s'arrache du bar dans un nuage de poussière.
+film.realride.17900 = La moto se rapproche.
+film.realride.21800 = Dans ses lunettes, une moto.
+film.dazed.19300 = Ben est couché sur le dos sur la route, blessé.
+film.dazed.22900 = Ses yeux s'ouvrent et se ferment. Le ciel s'assombrit. Son nez est entaillé, et sa jambe saigne.
+film.dazed.34900 = Un flash.
+film.vision.0 = Une image floue : quelqu'un avec des lunettes rondes et un masque noir. Elle s'éclaircit : une personne rousse, en masque à gaz.
+film.mwc.5100 = La nuit. Ben démarre sa moto. Du feu jaillit des pots et prend à un câble qui pend à côté de l'atelier.
+film.mwc.12000 = Il s'en va, laissant une traînée de feu sur le chemin.
+film.mwc.17800 = Mo le regarde partir, sans sourire. Le câble en feu se rompt et tombe derrière elle.
+film.boluskil.0 = Mo travaille dans l'atelier, dos à la porte. Dehors, un gros homme de main en cravate verte prépare un pistolet et sourit.
+film.boluskil.7800 = Il entre. Mo voit son reflet dans un grille-pain et appuie sur un bouton.
+film.boluskil.12000 = L'homme disparaît du reflet et atterrit en bas, dans la ferraille. Ben fonce sur la route.
+film.boluskil.23000 = Mo le fouille.
+film.boluskil.34000 = La limousine de Ripburger arrive.
+film.ntreact.0 = Ben écarquille les yeux.
+film.barkdog.0 = Un énorme chien blanc aux yeux rouges aboie.
+film.barkdog.short = Le chien aboie sur Ben.
+film.burstdog.0 = La gueule du chien surgit de la ferraille, tous crocs dehors, et se jette en avant.
+film.burstdog.short = Le chien surgit de la ferraille.
+film.showsmrk.0 = Ben sourit.
+film.2009_10.4200 = Ben est assis sur sa moto, réparée.
+film.snapfoto.4400 = Un appareil photo caché.
+film.rip_kill.3400 = Un appareil caché, photo par photo : Ripburger bat Corley à coups de canne.
+film.flinch.0 = L'appareil s'abaisse.
+film.ces_nite.0 = La nuit. Au loin, sur la route vide, la moto de Ben apparaît. Il se rapproche.
+film.niteride.0 = Ben roule toujours dans la nuit.
+film.om.0 = Dans les lunettes de Ben apparaît l'arrière d'un camion. Ben le double.
+film.om.15500 = Devant, sur une autre moto, Mo, en lunettes noires. Elle se retourne, accélère et disparaît, laissant une fumée blanche.
+film.om.25500 = Ben reste derrière, seul sur la route.
+film.om.42600 = Le camion double Ben. Le chauffeur, à la longue barbe, le regarde dans le rétroviseur.
+film.om.59600 = Quelqu'un voit la route avec des lunettes électroniques. Un point vert apparaît, avec les mots : moto solitaire.
+film.om.67200 = Deux motos jaunes au nez pointu surgissent derrière Ben et le doublent.
+film.om.75800 = Encore les lunettes électroniques : cette fois, le camion apparaît.
+film.om.83000 = Dans le rétroviseur du camion apparaissent trois motos jaunes. Le chauffeur sourit et accélère.
+film.om.93000 = Un motard au visage bandé tire une bombe, qui se colle au moteur du camion.
+film.om.101000 = Une des motos s'arrête en travers de la route.
+film.om.107300 = Dans la gorge, une explosion fait tomber le pont.
+film.om.113800 = Le camion est renversé sur la route, une flaque jaune à côté. Les motards l'examinent.
+film.bc.0 = Ben file sur la route, en souriant.
+film.bc.7000 = Il lève l'avant de la moto et roule sur la roue arrière.
+film.bc.13000 = Ben a l'air effrayé. La roue avant n'est plus là.
+film.bc.19200 = L'avant de la moto heurte la route, dans des étincelles. Elle prend feu et glisse hors de la route, traînant une fumée noire.
+film.offgogg.0 = Ben retire les lunettes.
+film.jg.0 = Ben passe devant le Ranch du Vison et continue.
+film.jg.7500 = Il touche un panneau sur la moto et file en avant, laissant une fumée blanche.
+film.jg.14500 = La moto saute du pont brisé et vole au-dessus de la gorge, des flammes bleues aux pots.
+film.jg.21500 = Elle atterrit de l'autre côté et s'arrête en dérapant.
+film.nitefade.0 = Ben continue de rouler. La nuit tombe.
+film.nitefade.11500 = Dans ses lunettes, des lumières orange à l'horizon. Le ciel devient rouge.
+film.gr_win.0 = Les Caverneux foncent dans la grotte, en lunettes électroniques.
+film.gr_win.5000 = L'un d'eux monte la rampe, s'envole et explose contre le plafond. Un autre sort de la route.
+film.gr_win.9900 = Ben s'en va, remorquant la rampe.
+film.gr_los.0 = Les Caverneux foncent dans la grotte, en lunettes électroniques. Ben se retourne, les dents serrées.
+film.gr_los.13200 = Leurs lunettes affichent un mot : rampe.
+film.gr_los.short = Les lunettes des Caverneux affichent un mot : rampe.
+film.mo_fume.0 = Mo est furieuse.
+room.0-69.0 = Écran de veille : sur un moniteur, des modèles de véhicules tournent lentement. N'importe quelle touche ramène au jeu.
+thing.554.0 = La remorque bascule et se dresse à la verticale. L'engrais se répand et couvre la route d'un bord à l'autre.
+road.15.0 = Le ranch, vu d'en haut. Une voiture bleue y attend, le blond à la fenêtre. Ben passe, et la voiture le suit.
+road.16.0 = Ben roule sur l'engrais et soulève un nuage jaune. Dans la voiture bleue, les deux ne voient plus la route.
+room.13-144.0 = La voiture bleue s'est écrasée contre les rochers, les deux hommes debout à côté. Une voiture blanche s'arrête près d'eux.
+
+# Le bar, la caravane et l'atelier de Mo
+room.6-92.0 = La moto, de près. La clef n'est pas sur le contact.
+room.1-16.0 = Ben est couché dans un atelier.
+voice.1FFDA02.900 = La personne retire le masque : c'est une femme.
+room.21-24.0 = La botte de Ben enfonce la porte. Todd tombe assommé près du mur.
+room.21-24.short = La botte de Ben enfonce la porte.
+room.18-29.0 = Une plate-forme descend de l'atelier, avec Mo et la moto.
+voice.2E1ECEC.5500 = Miranda monte dans une voiture bleue derrière la maison et s'en va.
+
+# Le gazomètre et la casse
+room.76-20.1000 = Un hovercraft de police avec des projecteurs vole vers la tour.
+room.78-26.0 = Ben s'enfuit par la porte, sous les tirs.
+voice.18DDE20.2800 = L'hovercraft se pose au pied de la tour.
+room.86-76.0 = L'hovercraft reste vide, à côté de l'échelle.
+voice.6118F4D.1900 = Ben court à la cabane de Mo. De l'horizon arrive un autre hovercraft, qui passe bas au-dessus de la ville.
+room.28-91.1000 = Ben traverse la cour en courant, le chien derrière lui, et grimpe sur la ferraille.
+
+# Le barrage
+room.29-41.0 = Devant, des lumières et des projecteurs : des hovercrafts de police barrent la route.
+voice.623F8DB.1200 = Ben fait demi-tour et repart vers la ville.
+voice.625EFDE.2100 = Les hovercrafts s'élèvent et volent vers la tour. Ben quitte la ville par la route, maintenant libre.
+room.20-41.0 = Les lumières du barrage brillent devant. Ben arrête la moto.
+voice.628AD90.2300 = Il fait demi-tour et repart vers la ville.
+
+# Le meurtre
+room.121-31.0 = Ben arrête la moto près de deux Putois, au bord de la route.
+room.31-32.10500 = Corley, cheveux blancs, sort des toilettes en pierre et se soulage contre le mur.
+room.34-32.0 = Corley est étendu par terre, couvert de sang.
+voice.1AB41EE.1500 = Il lève la canne.
+room.32-157.1000 = Ben regarde au coin du mur.
+
+# Miranda et le camion
+room.115-116.3000 = Ben s'arrête dans le noir, près d'une benne à ordures.
+voice.28527FF.3400 = Miranda tend à Ben une bande de cartes, qui se déplie jusqu'à son genou.
+room.107-115.500 = Le camion s'en va sur la route.
+room.115-42.0 = Ben est recroquevillé dans le noir, à côté du moteur.
+voice.5D04F58.1900 = Le camion s'arrête.
+voice.5DD3BED.1200 = Le camion repart.
+room.42-191.0 = Il fait jour. Le camion est arrêté devant une grange, et Emmet travaille sur le moteur. Ben sort de derrière la cabine.
+room.190-43.0 = Emmet s'en va avec le camion.
+
+# Le ranch et la grotte
+voice.CD473A.900 = Une autre moto sort de derrière un rocher rouge et file sur la route. Ben court à la sienne et la suit.
+room.43-171.0 = Une voiture bleue s'arrête devant le ranch.
+room.13-47.0 = Un pan de roche s'ouvre comme une porte. Ben entre à moto, et il se referme.
+
+# L'avion des Charognards
+room.51-52.0 = Ben arrive à moto devant un champ sombre, avec des crânes sur des pieux. Un squelette pend à un poteau.
+room.0-94.500 = Dans l'avion. Ben est ligoté, et Mo regarde les photos, les larmes aux yeux.
+
+# La réunion des actionnaires
+voice.424AF33.2400 = Ripburger parle à un pupitre, sur une scène aux grands écrans.
+voice.43000FD.1800 = Sur le grand écran, un petit minibus argenté. Il lève les bras.
+voice.3E337F9.900 = Le minibus est de retour à l'écran.
+voice.6302427.1400 = Ben s'enfuit dans le couloir.
+voice.3C43F51.3400 = Le film brûle, et l'écran devient blanc.
+voice.3CD2453.3200 = Une rousse regarde le projecteur : le film en pend en bandes défaites.
+voice.51969F0.3500 = Sur le grand écran : Ripburger frappe Corley avec sa canne.
+voice.51969F0.9800 = Puis l'énorme visage de Corley.
+voice.531829F.2000 = Mo monte au pupitre et prend la place de Ripburger.
+voice.536A4F7.1400 = Sur le moniteur, Ripburger s'enfuit dans un couloir.
+voice.5370D2A.3700 = Ben sort de l'usine. Au loin, un camion jaune s'en va.
+voice.53E2182.1600 = Ben arrive sur la scène.
+
+# La fin
+scene.174.3000 = Ben descend du camion, passe dessous et entre dans l'avion.
+room.1-74.0 = Un enterrement.
+voice.2CC0A25.1800 = Mo et Ben, en deuil, sont parmi des amis près du cercueil.
+room.74-126.0 = Mo et Ben à l'arrière d'une voiture.
+voice.2C30D6F.900 = La place de Ben est vide.
+room.126-153.1200 = Ben s'en va à moto, seul, vers le soleil couchant.
+names.end.18000 = Le logo LucasArts.
+names.end.36000 = Sur la route vide apparaît un petit lapin jaune, qui sautille derrière Ben. Puis un autre, et encore un autre, toute une bande.

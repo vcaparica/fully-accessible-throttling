@@ -1,0 +1,2 @@
+Tolk by Davy Kager, https://github.com/dkager/tolk, commit e5149f0cb6ef9b941673017e0e7b7c409e485fbe.
+Unchanged, except that TolkJNI.cpp (Java) is left out. LGPL version 3, see LICENSE.txt; the NVDA client library is under LICENSE-NVDA.txt.

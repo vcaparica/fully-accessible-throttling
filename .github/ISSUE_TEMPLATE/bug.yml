@@ -1,0 +1,40 @@
+name: Bug or problem
+description: Something the mod said wrongly, did not say, or did wrongly.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thank you for testing. Please keep the title free of story spoilers; other players read the list.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you heard, and what you expected to hear.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where in the game?
+      description: The place or scene, as the mod names it.
+  - type: input
+    id: language
+    attributes:
+      label: Language of the game's text
+      placeholder: English, Português, Français, Italiano, Deutsch, Español, Русский
+  - type: input
+    id: reader
+    attributes:
+      label: Screen reader
+      placeholder: NVDA 2026.1, JAWS, Narrator, none
+  - type: input
+    id: version
+    attributes:
+      label: Version of the mod
+      description: The installer tells it in its Status field.
+      placeholder: "0.1"
+  - type: textarea
+    id: logs
+    attributes:
+      label: The logs
+      description: Drag these two files here, from the folder A11y in the game's folder. a11y.log is the last run of the game, a11y.prev.log the one before. They hold what the mod said and noticed, and no personal information.

@@ -1,0 +1,298 @@
+# The way through the whole game, put together from the steps of the sessions of 25 and 26 December 2026, in Portuguese; it was played in several sessions, each from a save of the one before, never in one go. It gives everything away.
+# tools/play_through.py LOG tools/whole_game.steps --from LINE plays on from a line. The fights depend on who rides up,
+# so the road's part is a recipe, not a recording; the field, the derby, the stadium and the ending have drivers of their own.
+
+== the bar
+Parede da frente ENTER
+quiet 4
+Tampa, do lado direito ENTER
+quiet 6
+Saída à direita W
+quiet 5
+Moto P
+quiet 6
+Porta K
+quiet 6
+Porta W
+quiet 6
+Barman P
+quiet 9
+Saída para a frente W
+quiet 4
+use Chaves > Moto
+hear Rottwheeler. | 60
+fight Adversário | 105
+
+== the town
+quiet 9
+free
+talk conserto
+say voltar ao trabalho
+quiet 5
+Galão P
+quiet 5
+Mangueira P
+quiet 5
+Saída à direita W
+quiet 4
+# the trailer: he opens only when he has shouted; meat, pick and torch inside
+Saída à direita 1 W
+quiet 5
+Porta P
+hear vagabundo | 14
+Porta K
+quiet 6
+Geladeira P
+quiet 4
+Carne P
+quiet 4
+Gazua P
+quiet 4
+Armário P
+quiet 4
+
+== the tower
+Torre W
+arrive
+use Gazua > Tranca
+quiet 5
+Cadeado P
+quiet 3
+Portão W
+arrive
+Escada P
+wait 5
+Cano W
+quiet 16
+use Mangueira > Tampa
+quiet 4
+use Galão > Mangueira
+quiet 5
+Mangueira T
+quiet 9
+Galão P
+quiet 9
+
+== the junkyard
+Portão W
+arrive
+Muro W
+arrive
+use Cadeado > Trinco
+quiet 5
+Corrente P
+quiet 9
+Porta W
+arrive
+use Carne > azul-escuro 1
+quiet 12
+Saída à esquerda W
+hear Pátio do ferro
+Eletroímã W
+quiet 6
+# the crane: the numbers are the keys of its levers
+key 3
+quiet 2
+key 2 4
+quiet 2
+key 6
+quiet 2
+key 8
+hear Pátio | 15
+Sucata P
+quiet 12
+
+== out of the town
+Entrada W
+arrive
+use Galão > Moto
+quiet 12
+Torre W
+arrive
+Portão W
+arrive
+Escada P
+quiet 20
+Entrada W
+arrive
+Câmera P
+quiet 4
+Moto P
+quiet 9
+Estrada para o horizonte W
+quiet 9
+Bar W
+arrive
+use Identidade > Emmet
+quiet 14
+
+== the ranch
+Moto E
+quiet 4
+Saída à direita 2 W
+arrive
+Travesseiro P
+quiet 8
+use Chave de rodas > Tranca
+quiet 14
+free
+
+== the mine road
+Fertilizante P
+quiet 8
+Saída ao fundo W
+hear Mirante | 60
+Moto P
+quiet 4
+Saída à esquerda W
+hear Old Mine | 60
+key ENTER
+quiet 8
+talk se cuida
+# until the goggles are his: a weapon wins only against the right rider
+fight óculos | 900 | cavefish=tábua, vulture=corrente, rottwheeler=motosserra
+key TAB
+hear Caverna | 200
+key ENTER
+quiet 4
+Saída à direita W
+quiet 5
+Saída pela estrada 2 W
+quiet 5
+Rampa P
+quiet 5
+Rampa P
+quiet 5
+Moto P
+quiet 5
+Saída à direita W
+hear arrancar | 60
+key ENTER
+hear Mirante | 90
+
+== the gorge
+Saída à esquerda W
+hear pare | 60
+key ENTER
+quiet 6
+use Chave de rodas > Roda 1
+quiet 6
+Trailer K
+quiet 9
+Moto P
+quiet 4
+Saída ao fundo W
+hear Mirante | 120
+Saída à esquerda W
+hear pare | 60
+key ENTER
+quiet 6
+use Chave de rodas > Para-lama
+quiet 6
+Moto P
+quiet 4
+Saída para a frente W
+hear Mirante | 60
+Saída à direita W
+hear Corleyville | 90
+
+== the stadium and the field
+Entrada do estádio W
+hear Barraca | 30
+Souvenires E
+hear olhada aqui | 40
+Coelho, P
+wait 7
+Saída para a frente W
+hear Corleyville | 30
+Moto P
+wait 4
+Saída ao fundo W
+hear 2 coisas | 45
+use Coelho > Campo
+hear pilha caiu | 40
+Pilha P
+wait 3
+Saída para a frente W
+hear Corleyville | 40
+Entrada do estádio W
+hear Barraca | 30
+use Pilha > Carrinho
+wait 5
+Saída ao fundo W
+hear Catraca | 25
+Roleta W
+hear 5 coisas | 40
+Caixa P
+wait 5
+Saída para a frente W
+hear Corleyville | 30
+Moto P
+wait 4
+Saída ao fundo W
+hear 2 coisas | 45
+# tools/field_driver.py
+hear 4 opções | 300
+say senão
+wait 3
+say xingar
+wait 3
+say Dínamo
+# tools/derby_driver.py
+# tools/stadium_driver.py
+
+== the factory
+Peças P
+hear Peças | 10
+Peça com o número 1 E
+quiet 3
+Peça com o número 4 E
+quiet 3
+Voltar ENTER
+wait 3
+Maureen T
+quiet 2
+say que chave
+quiet 5
+say passagem secreta
+quiet 6
+say ponto certo
+quiet 6
+say Vou ver
+free
+Saída ao fundo W
+arrive
+Lado esquerdo W
+arrive
+Muro: rachadura que desce W
+wait 4
+next Medidores pretos | 20
+Muro: rachadura que desce K
+wait 5
+Escotilha 2 W
+arrive
+Escotilha, saída W
+arrive
+Cofre P
+quiet 6
+# The numbers of the safe: 1 5 4 4 9 2, with Right and Up or Down, then the big button.
+Botão grande ENTER
+wait 14
+Saída à direita W
+arrive
+use Cartão > Leitor
+quiet 6
+Porta cinza da direita W
+arrive Sala
+Alavanca luz P
+wait 1.2
+Alavanca luz P
+wait 1.2
+Alav. motor P
+wait 45
+Porta cinza do meio W
+arrive
+use Fotos > Cavalete
+quiet 6
+use Testamento > rolo
+# tools/ending_driver.py

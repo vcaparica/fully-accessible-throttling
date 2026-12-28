@@ -1,0 +1,20 @@
+// The installer's window. Its words are set by the program, in English or Portuguese: see words.h.
+// The order of the controls here is the order of the Tab key. Each static text names the control after it.
+#include <windows.h>
+#include "ids.h"
+
+IDD_SETUP DIALOGEX 0, 0, 300, 150
+STYLE DS_SHELLFONT | DS_CENTER | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU | WS_MINIMIZEBOX
+EXSTYLE WS_EX_APPWINDOW
+CAPTION "Setup"
+FONT 9, "MS Shell Dlg 2"
+BEGIN
+  LTEXT "", IDC_ABOUT, 10, 8, 280, 20
+  LTEXT "", IDC_STATUS_LABEL, 10, 32, 280, 10
+  EDITTEXT IDC_STATUS, 10, 44, 280, 40, ES_MULTILINE | ES_READONLY | ES_AUTOVSCROLL | WS_VSCROLL | WS_TABSTOP
+  // No default button: the focus starts in the status, and Enter there must do nothing.
+  PUSHBUTTON "", IDC_INSTALL, 10, 94, 135, 18, WS_TABSTOP | WS_GROUP
+  PUSHBUTTON "", IDC_UNINSTALL, 155, 94, 135, 18, WS_TABSTOP
+  PUSHBUTTON "", IDC_UPDATES, 10, 120, 135, 18, WS_TABSTOP
+  PUSHBUTTON "", IDCANCEL, 155, 120, 135, 18, WS_TABSTOP
+END
