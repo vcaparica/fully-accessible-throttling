@@ -34,7 +34,8 @@ Tout se fait au clavier. Les touches et les sons du mod sont expliqués ici, une
 
 1. Les dialogues entre les personnages sont lus dans la langue du texte choisie dans le jeu, et tout ce que le mod dit lui-même est aussi dans cette langue. Si vous en changez en cours de partie, le mod suit. Choisissez la même langue pour la voix de votre lecteur d'écran.
 2. Tous les menus sont lus quand vous vous y déplacez avec les flèches : menu principal et menu de pause, paramètres avec leurs valeurs, emplacements de sauvegarde avec le lieu, la date et l'heure, questions avec leurs boutons, Comment jouer, les commandes, les menus de bonus et le juke-box. Entrée choisit, Échap revient en arrière ; ce sont les touches du jeu lui-même.
-3. F2 active et désactive la lecture des dialogues. Le mod retient votre choix.
+3. Dans le menu principal, le menu de pause, Aide et options et Bonus, les boutons forment une seule liste : les flèches haut et bas la parcourent, et chaque bouton est lu avec sa place, comme dans « Nouvelle partie, 1 sur 5 ». La liste s'arrête aux deux bouts, et les flèches gauche et droite n'y font rien.
+4. F2 active et désactive la lecture des dialogues. Le mod retient votre choix.
 
 ### Touches pour explorer
 

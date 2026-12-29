@@ -23,6 +23,7 @@ menu.picture = Image
 menu.songs = Morceaux
 menu.sound = Qualité du son
 menu.chosen = sélectionné
+menu.place = {0} sur {1}
 controls.reading = Active ou désactive la lecture des dialogues
 key.period = Point
 key.escape = Échap

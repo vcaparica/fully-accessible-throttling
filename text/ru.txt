@@ -23,6 +23,7 @@ menu.picture = Изображение
 menu.songs = Песни
 menu.sound = Качество звука
 menu.chosen = выбрано
+menu.place = {0} из {1}
 controls.reading = Включить или выключить чтение диалогов
 key.period = Точка
 key.escape = Esc

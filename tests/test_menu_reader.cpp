@@ -1,3 +1,4 @@
+#include <map>
 #include <algorithm>
 
 #include "doctest.h"
@@ -385,4 +386,103 @@ TEST_CASE("the credits have nothing to choose, and are open until they are finis
   f.put<uint32_t>(m + addr::kCreditsFinished, 0);
   f.put<uint8_t>(m + addr::kMenuInUse, 0);
   CHECK_FALSE(read_menu(f, m));
+}
+
+namespace {
+// A menu with a picture button at each of the given places. shown: those that the picture shows.
+struct Listed : FakeMenus {
+  uint32_t root = control(kRoot), m;
+  std::map<uint32_t, uint32_t> at;
+  Listed(uint32_t kind, std::vector<uint32_t> fields, std::vector<uint32_t> hidden = {}) {
+    std::vector<uint32_t> all;
+    for (uint32_t f : fields) all.push_back(at[f] = control(kPicture, "", std::ranges::find(hidden, f) == hidden.end()));
+    children(root, all);
+    m = menu(kind, root);
+    for (uint32_t f : fields) put(m + f, at[f]);
+  }
+  std::vector<uint32_t> controls(std::vector<uint32_t> fields) {
+    std::vector<uint32_t> all;
+    for (uint32_t f : fields) all.push_back(at[f]);
+    return all;
+  }
+};
+const std::vector<uint32_t> kMainFields = {0xac, 0xb4, 0xb8, 0xc0, 0xc8, 0xcc, 0xd0};
+}  // namespace
+
+TEST_CASE("the main menu's buttons come in the list's order") {
+  Listed f(addr::kMainMenu, kMainFields, {0xc0, 0xc8});
+  CHECK(menu_buttons(f, f.m) == f.controls({0xac, 0xb8, 0xcc, 0xd0, 0xb4}));
+}
+
+TEST_CASE("the pause menu counts Resume and Save") {
+  Listed f(addr::kMainMenu, kMainFields);
+  f.put<uint32_t>(f.m + addr::kMainIsPause, 1);
+  CHECK(menu_buttons(f, f.m) == f.controls({0xc8, 0xac, 0xc0, 0xb8, 0xcc, 0xd0, 0xb4}));
+}
+
+TEST_CASE("Help and Options and Bonus have their order") {
+  Listed options(addr::kOptionsMenu, {0xc0, 0xbc, 0xb8, 0xb4, 0xb0});
+  CHECK(menu_buttons(options, options.m) == options.controls({0xb0, 0xb4, 0xb8, 0xbc, 0xc0}));
+  Listed bonus(addr::kBonusMenu, {0xdc, 0xd8, 0xc4, 0xc0});
+  CHECK(menu_buttons(bonus, bonus.m) == bonus.controls({0xc0, 0xc4, 0xd8, 0xdc}));
+}
+
+TEST_CASE("the highlighted button knows its place") {
+  Listed f(addr::kMainMenu, kMainFields, {0xc0, 0xc8});
+  f.highlight(f.m, f.at[0xcc]);
+  const auto item = read_menu(f, f.m);
+  REQUIRE(item);
+  CHECK(item->label == Phrase{{Game, "MENU_BONUS_TITLE"}});
+  CHECK(item->place == 3);
+  CHECK(item->of == 5);
+}
+
+TEST_CASE("other menus have no place") {
+  FakeMenus f;
+  const auto root = f.control(kRoot), back = f.control(kText);
+  f.children(root, {back});
+  const auto m = f.menu(addr::kHowToMenu, root);
+  f.put(m + 0xc4, back);
+  f.highlight(m, back);
+  const auto item = read_menu(f, m);
+  REQUIRE(item);
+  CHECK(item->place == 0);
+  CHECK(item->of == 0);
+  CHECK(menu_buttons(f, m).empty());
+}
+
+TEST_CASE("a menu not in use has no buttons") {
+  Listed f(addr::kMainMenu, kMainFields);
+  f.put<uint8_t>(f.m + addr::kMenuInUse, 0);
+  CHECK(menu_buttons(f, f.m).empty());
+}
+
+TEST_CASE("a box in front hides the list") {
+  Listed f(addr::kMainMenu, kMainFields, {0xc0, 0xc8});
+  const auto box = f.menu(addr::kMessageBox, f.control(kRoot));
+  const uint32_t alone[] = {f.m}, both[] = {f.m, box};
+  CHECK(front_menu_buttons(f, alone) == f.controls({0xac, 0xb8, 0xcc, 0xd0, 0xb4}));
+  CHECK(front_menu_buttons(f, both).empty());
+  f.put<uint8_t>(box + addr::kMenuInUse, 0);  // the box has closed
+  CHECK(front_menu_buttons(f, both) == f.controls({0xac, 0xb8, 0xcc, 0xd0, 0xb4}));
+}
+
+TEST_CASE("what is no menu any more is passed over") {
+  Listed f(addr::kMainMenu, kMainFields, {0xc0, 0xc8});
+  const auto gone = f.menu(0x123456, f.control(kRoot));  // its memory holds something else by now
+  const uint32_t both[] = {f.m, gone};
+  CHECK(front_menu_buttons(f, both) == f.controls({0xac, 0xb8, 0xcc, 0xd0, 0xb4}));
+}
+
+TEST_CASE("where the game does not let you save, Save is not in the list") {
+  auto fields = kMainFields;
+  fields.push_back(addr::kMainNoSavingSign);
+  Listed f(addr::kMainMenu, fields);
+  f.put<uint32_t>(f.m + addr::kMainIsPause, 1);
+  CHECK(menu_buttons(f, f.m) == f.controls({0xc8, 0xac, 0xb8, 0xcc, 0xd0, 0xb4}));
+  f.highlight(f.m, f.at[0xb8]);
+  CHECK(read_menu(f, f.m)->place == 3);
+  CHECK(read_menu(f, f.m)->of == 6);
+  f.put<uint8_t>(f.at[addr::kMainNoSavingSign] + addr::kControlShown, 0);
+  CHECK(menu_buttons(f, f.m).size() == 7);
 }

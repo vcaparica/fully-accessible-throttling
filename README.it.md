@@ -34,7 +34,8 @@ Si fa tutto dalla tastiera. I tasti e i suoni del mod sono spiegati qui, una par
 
 1. I dialoghi tra i personaggi vengono letti nella lingua del testo scelta nel gioco, e anche tutto ciò che dice il mod è in quella lingua. Se la cambi mentre giochi, il mod si adegua. Scegli la stessa lingua per la voce del tuo screen reader.
 2. Tutti i menu vengono letti mentre ti sposti con le frecce: menu principale e di pausa, impostazioni con i loro valori, slot di salvataggio con luogo, data e ora, domande con i loro pulsanti, Come giocare, i comandi, i menu bonus e il jukebox. Invio sceglie, Esc torna indietro; sono i tasti del gioco stesso.
-3. F2 attiva e disattiva la lettura dei dialoghi. Il mod ricorda la tua scelta.
+3. Nel menu principale, nel menu di pausa, in Aiuto e opzioni e in Bonus, i pulsanti sono un'unica lista: le frecce su e giù la percorrono, e ogni pulsante viene letto con il suo posto, come in "Nuova partita, 1 di 5". La lista si ferma alle due estremità, e le frecce sinistra e destra lì non fanno niente.
+4. F2 attiva e disattiva la lettura dei dialoghi. Il mod ricorda la tua scelta.
 
 ### Tasti per esplorare
 

@@ -22,7 +22,10 @@ struct Words {
     for (const MenuLine& line : body) add(all, joined(of(line.head), ": ", of(line.tail)));
     return all;
   }
-  std::string of(const MenuItem& i) const { return joined(joined(of(i.label), ": ", of(i.value)), ", ", of(i.extra)); }
+  std::string of(const MenuItem& i) const {
+    const std::string place = i.place > 0 ? own.get("menu.place", {std::to_string(i.place), std::to_string(i.of)}) : "";
+    return joined(joined(joined(of(i.label), ", ", place), ": ", of(i.value)), ", ", of(i.extra));
+  }
 
   static std::string joined(const std::string& a, const char* between, const std::string& b) {
     return a.empty() || b.empty() ? a + b : a + between + b;
@@ -75,7 +78,7 @@ std::optional<std::string> MenuSpeech::update(const std::optional<MenuItem>& ite
   const bool box = item->menu == MenuKind::Box, new_menu = !box && title_ != item->menu;
   const bool same_menu = said_ && said_->menu == item->menu;
   const bool new_body = new_menu || (same_menu ? said_->body != item->body : box);
-  const bool same_label = same_menu && !new_menu && said_->label == item->label;
+  const bool same_label = same_menu && !new_menu && said_->label == item->label && said_->place == item->place && said_->of == item->of;
   const bool same_value = said_ && said_->value == item->value;
   std::string text;
   if (new_menu) words.add(text, words.of(title_of(item->menu)));

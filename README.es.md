@@ -34,7 +34,8 @@ Todo se hace con el teclado. Las teclas y los sonidos del mod se explican aquí,
 
 1. Los diálogos entre personajes se leen en el idioma del texto elegido en el juego, y todo lo que dice el propio mod también está en ese idioma. Si lo cambias mientras juegas, el mod te sigue. Elige el mismo idioma para la voz de tu lector de pantalla.
 2. Todos los menús se leen al moverte con las flechas: el menú principal y el de pausa, los ajustes con sus valores, las ranuras de guardado con lugar, fecha y hora, las preguntas con sus botones, Cómo jugar, los controles, los menús de extras y la gramola. Intro elige y Escape vuelve atrás; son las teclas del propio juego.
-3. F2 activa y desactiva la lectura de diálogos. El mod recuerda tu elección.
+3. En el menú principal, el menú de pausa, Ayuda y opciones y Extras, los botones son una sola lista: las flechas arriba y abajo la recorren, y cada botón se lee con su lugar, como en «Nueva partida, 1 de 5». La lista se detiene en los dos extremos, y las flechas izquierda y derecha no hacen nada allí.
+4. F2 activa y desactiva la lectura de diálogos. El mod recuerda tu elección.
 
 ### Teclas para explorar
 

@@ -52,6 +52,17 @@ const Picture kPictures[] = {
     {addr::kSaveLoadMenu, 0xc4, own("menu.scroll_down")},
 };
 
+// The menus that are spoken and walked as one list, with their buttons from first to last.
+struct Order {
+  uint32_t menu;
+  std::vector<uint32_t> fields;
+};
+const Order kOrders[] = {
+    {addr::kMainMenu, {0xc8, 0xac, 0xc0, 0xb8, 0xcc, 0xd0, 0xb4}},  // resume, new game, save, load, bonus, help and options, exit
+    {addr::kOptionsMenu, {0xb0, 0xb4, 0xb8, 0xbc, 0xc0}},          // how to play, controls, settings, credits, back
+    {addr::kBonusMenu, {0xc0, 0xc4, 0xd8, 0xdc}},                  // concept art, audio commentary, juke box, back
+};
+
 constexpr uint32_t kTabs[] = {0xcc, 0x120, 0x174};  // of the settings
 
 // The controls page is a picture; these are its words.
@@ -144,6 +155,11 @@ class Reader {
       if (p.menu == *kind && pointer(menu_ + p.field) == hot) {
         item.id = (int)p.field;
         item.label = {p.name};
+        const auto list = buttons();
+        if (const auto at = std::ranges::find(list, hot); at != list.end()) {
+          item.place = int(at - list.begin()) + 1;
+          item.of = (int)list.size();
+        }
         if (*kind == addr::kBonusMenu && p.field == 0xc4) item.value = {commentary()};
         if (*kind == addr::kJukeboxMenu) item.value = jukebox_switch(p.field);
         return item;
@@ -158,6 +174,28 @@ class Reader {
       item.label.push_back(own("menu.tab"));
     if (item.label.empty()) item.label = {own("menu.unnamed")};
     return item;
+  }
+
+  // A menu that takes keys. What was a menu once may hold anything by now.
+  bool in_use() const {
+    static constexpr uint32_t kKnown[] = {addr::kMainMenu, addr::kOptionsMenu, addr::kControlsMenu, addr::kHowToMenu, addr::kSettingsMenu, addr::kSaveLoadMenu,
+                                          addr::kBonusMenu, addr::kConceptArtMenu, addr::kJukeboxMenu, addr::kCreditsMenu, addr::kMessageBox};
+    const auto kind = kind_of(menu_);
+    return kind && std::ranges::find(kKnown, *kind) != std::end(kKnown) && byte(menu_ + addr::kMenuInUse) == 1;
+  }
+
+  std::vector<uint32_t> buttons() const {
+    std::vector<uint32_t> all;
+    const auto kind = kind_of(menu_);
+    if (!in_use()) return all;
+    for (const Order& order : kOrders)
+      if (order.menu == *kind)
+        for (uint32_t field : order.fields) {
+          // Where the game does not let you save, its Save button is still shown, but takes no highlight.
+          if (*kind == addr::kMainMenu && field == 0xc0 && field_shown(addr::kMainNoSavingSign)) continue;
+          if (const uint32_t control = pointer(menu_ + field); control && shown(control)) all.push_back(control);
+        }
+    return all;
   }
 
   std::optional<Choices> choices() const {
@@ -285,6 +323,14 @@ std::optional<MenuItem> read_front_menu(const Memory& memory, std::span<const ui
   for (size_t i = opened.size(); i-- > 0;)
     if (auto item = read_menu(memory, opened[i], letters)) return item;
   return std::nullopt;
+}
+
+std::vector<uint32_t> menu_buttons(const Memory& memory, uint32_t menu) { return Reader(memory, menu, Letters::Western).buttons(); }
+
+std::vector<uint32_t> front_menu_buttons(const Memory& memory, std::span<const uint32_t> opened) {
+  for (size_t i = opened.size(); i-- > 0;)
+    if (const Reader menu(memory, opened[i], Letters::Western); menu.in_use()) return menu.buttons();
+  return {};
 }
 
 std::optional<Choices> read_choices(const Memory& memory, uint32_t panel, Letters letters) { return Reader(memory, panel, letters).choices(); }

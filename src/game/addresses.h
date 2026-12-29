@@ -63,6 +63,8 @@ constexpr uint32_t kOpenCredits = 0x57e960;  // the credits do not pass there, b
 constexpr uint32_t kMainMenu = 0x91ab0c, kOptionsMenu = 0x91afe4, kControlsMenu = 0x91a594, kHowToMenu = 0x91a75c,
                    kSettingsMenu = 0x91b56c, kSaveLoadMenu = 0x91b1cc, kBonusMenu = 0x91a2fc, kConceptArtMenu = 0x91a464,
                    kJukeboxMenu = 0x91a8ac, kCreditsMenu = 0x91a65c, kMessageBox = 0x91af14;
+// Highlights a control or takes the highlight off it: the control in ecx, one argument, 1 or 0. The game calls it when a menu begins to take keys.
+constexpr uint32_t kHighlightControl = 0x6a8020;
 constexpr uint32_t kMenuRoot = 0x4c;         // its outermost control
 constexpr uint32_t kMenuInUse = 0x94;        // byte, 1 while it takes keys
 constexpr uint32_t kMenuHighlighted = 0x9c;  // a control

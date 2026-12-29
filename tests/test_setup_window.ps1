@@ -3,6 +3,7 @@
 # Small windows open and close by themselves for some seconds. Nothing outside the temporary folder is touched:
 # the installer is always started with /dir.
 param([Parameter(Mandatory)][string]$Setup, [Parameter(Mandatory)][string]$Package, [string]$Game)
+$number = (Get-Content (Join-Path (Split-Path $PSScriptRoot) 'version.txt') -TotalCount 1).Trim()
 $ErrorActionPreference = 'Stop'
 $Setup = (Resolve-Path $Setup).Path; $Package = (Resolve-Path $Package).Path
 # The window is read through MSAA, as NVDA reads standard buttons and fields.
@@ -92,7 +93,7 @@ try {
   if (-not $main) { throw 'the installer did not open a window' }
 
   # What a screen reader is told.
-  Check ([Win]::Title($main) -eq 'Fully Accessible Throttling 0.1 Setup') "window title: $([Win]::Title($main))"
+  Check ([Win]::Title($main) -eq "Fully Accessible Throttling $number Setup") "window title: $([Win]::Title($main))"
   $told = @{}; foreach ($id in 103, 104, 105, 106, 2) { $told[$id] = [Win]::Told([Win]::GetDlgItem($main, $id)) }
   $names = @(104, 105, 106, 2 | ForEach-Object { $told[$_][1] })
   Check (($names -join '|') -eq 'Install Mod|Uninstall Mod|Check for Updates|Close') "buttons, in order: $($names -join ', ')"
@@ -125,7 +126,7 @@ try {
     Check $same "all $(@($want).Count) files of the package are in place, byte for byte"
     $extra = Files $Game | Where-Object { $_ -notin $want -and $_ -notin $before }
     Check (($extra -join ',') -eq 'A11y\installed.txt') "nothing else was written but A11y\installed.txt ($($extra -join ','))"
-    Check ([Win]::Field($main, 103) -like '*Version 0.1 of the mod is installed.') 'status: version 0.1 is installed'
+    Check ([Win]::Field($main, 103) -like "*Version $number of the mod is installed.") 'status: this version is installed'
 
     # Settings and logs outlive a second installation.
     Set-Content "$Game\A11y\config.ini" 'mine' -NoNewline; Set-Content "$Game\A11y\a11y.log" 'log' -NoNewline

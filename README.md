@@ -40,7 +40,8 @@ Everything is done from the keyboard. The mod's keys and sounds are explained he
 
 1. Dialogue between characters is read in the text language chosen in the game, and everything the mod says itself is in that language too. If you change it while playing, the mod follows. Choose the same language for the voice of your screen reader.
 2. All menus are read as you move with the arrow keys: main and pause menu, settings with their values, save slots with place, date and time, questions with their buttons, How to play, the controls, the bonus menus and the juke box. Enter chooses, Escape goes back; these are the game's own keys.
-3. F2 turns the reading of dialogue on and off. The mod remembers your choice.
+3. In the main menu, the pause menu, Help & Options and Bonus, the buttons are one list: Up and Down move through it, and each button is read with its place, as in "New Game, 1 of 5". The list stops at both ends, and Left and Right do nothing there.
+4. F2 turns the reading of dialogue on and off. The mod remembers your choice.
 
 ### Keys for exploring
 
@@ -220,7 +221,8 @@ Tudo é feito pelo teclado. As teclas e os sons do mod são explicados aqui, uma
 
 1. Os diálogos entre os personagens são lidos no idioma de texto escolhido no jogo, e tudo o que o próprio mod diz também sai nesse idioma. Se você o mudar durante o jogo, o mod acompanha. Escolha o mesmo idioma para a voz do seu leitor de telas.
 2. Todos os menus são lidos enquanto você anda com as setas: menu principal e de pausa, configurações com seus valores, jogos salvos com lugar, data e hora, perguntas com seus botões, Como jogar, os controles, os menus de bônus e a juke box. Enter escolhe, Escape volta; são as teclas do próprio jogo.
-3. F2 liga e desliga a leitura dos diálogos. O mod guarda a sua escolha.
+3. No menu principal, no menu de pausa, em Ajuda e opções e em Bônus, os botões são uma lista só: as setas para cima e para baixo andam por ela, e cada botão é lido com o seu lugar, como em "Novo jogo, 1 de 5". A lista para nas duas pontas, e as setas para os lados não fazem nada ali.
+4. F2 liga e desliga a leitura dos diálogos. O mod guarda a sua escolha.
 
 ### Teclas para explorar
 

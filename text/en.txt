@@ -23,6 +23,7 @@ menu.picture = Picture
 menu.songs = Songs
 menu.sound = Sound quality
 menu.chosen = chosen
+menu.place = {0} of {1}
 controls.reading = Turns the reading of dialogue on and off
 key.period = Period
 key.escape = Esc

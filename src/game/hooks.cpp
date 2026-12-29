@@ -35,6 +35,7 @@ std::vector<uint32_t> menus;
 
 void* real_load_table;
 void* real_menu_update;
+bool highlight_found = false;
 void* real_open_credits;
 void* volatile localization;
 void* volatile localization_kind;  // its first field, which changes when the game throws it away
@@ -323,7 +324,10 @@ bool starts_with(uint32_t va, std::initializer_list<uint8_t> expected) {
 }
 }  // namespace
 
+bool can_highlight() { return highlight_found; }
+
 bool install_hooks() {
+  highlight_found = starts_with(addr::kHighlightControl, {0x55, 0x8b, 0xec, 0x56, 0x8b, 0xf1, 0x8b, 0x4e, 0x14});
   if (!starts_with(addr::kSpeakLine, {0x56, 0x8b, 0x35}) ||
       !starts_with(addr::kLoadSpeechTable, {0x55, 0x8b, 0xec, 0x81, 0xec, 0x0c, 0x01, 0x00, 0x00}) ||
       !starts_with(addr::kMenuUpdate, {0x8b, 0x81, 0xa0, 0x00, 0x00, 0x00}) ||

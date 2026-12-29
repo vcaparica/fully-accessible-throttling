@@ -4,6 +4,7 @@
 
 #include "core/log.h"
 #include "game/hooks.h"
+#include "game/menu_walk.h"
 
 namespace {
 KeyBox* keys;
@@ -11,6 +12,9 @@ HWND watched;
 constexpr wchar_t kOwn[] = L"FullyAccessibleThrottling";  // where each window keeps its own procedure
 
 LRESULT CALLBACK window(HWND w, UINT message, WPARAM code, LPARAM more) {
+  // The menus that are walked as one list come first: there the arrow keys are neither the game's nor the explorer's.
+  if (message == WM_KEYDOWN && menu_arrow_down((int)code, (more & (1 << 30)) != 0)) return 0;
+  if (message == WM_KEYUP && menu_arrow_up((int)code)) return 0;
   const bool ours = message == WM_KEYDOWN ? keys->down((int)code, (more & (1 << 30)) != 0, GetKeyState(VK_CONTROL) < 0, GetKeyState(VK_SHIFT) < 0)
                     : message == WM_KEYUP ? keys->up((int)code)
                     : message == WM_CHAR  ? keys->character()

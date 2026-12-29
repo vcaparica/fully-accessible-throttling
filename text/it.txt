@@ -23,6 +23,7 @@ menu.picture = Immagine
 menu.songs = Brani
 menu.sound = Qualità audio
 menu.chosen = scelto
+menu.place = {0} di {1}
 controls.reading = Attiva e disattiva la lettura dei dialoghi
 key.period = Punto
 key.escape = Esc

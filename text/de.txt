@@ -23,6 +23,7 @@ menu.picture = Bild
 menu.songs = Songs
 menu.sound = Klangqualität
 menu.chosen = ausgewählt
+menu.place = {0} von {1}
 controls.reading = Schaltet das Vorlesen der Dialoge an und aus
 key.period = Punkt
 key.escape = Escape

@@ -31,6 +31,9 @@ void press_right_button();  // of the mouse, for the game only
 // The text language chosen in the game's settings. Nothing until the game has loaded its texts.
 std::optional<Lang> current_language();
 
+// Whether the routine that highlights a control is where it was found. If not, the menus keep the game's own arrow keys.
+bool can_highlight();
+
 // The menus seen opening or closing, the one that did so last at the end. They may be gone by now.
 std::vector<uint32_t> opened_menus();
 

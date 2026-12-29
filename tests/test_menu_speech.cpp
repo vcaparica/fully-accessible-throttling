@@ -134,3 +134,45 @@ TEST_CASE("an item without any words says nothing") {
   CHECK(l.hear(MenuItem{MenuKind::Pause, 5, {{Game, "NO_SUCH_KEY"}}, {}, {}, {}}) == "");
   CHECK(l.hear(MenuItem{MenuKind::Pause, 6, {}, {}, {}, {}}) == "");
 }
+
+namespace {
+MenuItem placed(MenuKind menu, int id, std::string label, int place, int of, std::string value = "") {
+  MenuItem i = plain(menu, id, std::move(label), std::move(value));
+  i.place = place;
+  i.of = of;
+  return i;
+}
+}  // namespace
+
+TEST_CASE("a button is spoken with its place") {
+  Listener l;
+  CHECK(l.hear(placed(MenuKind::Main, 0xac, "Novo jogo", 1, 5)) == "Menu principal. Novo jogo, 1 de 5");
+}
+
+TEST_CASE("the value comes after the place, and alone when only it changes") {
+  Listener l;
+  l.hear(placed(MenuKind::Bonus, 0xc0, "Arte", 1, 4));
+  CHECK(l.hear(placed(MenuKind::Bonus, 0xc4, "Comentário", 2, 4, "Ligado")) == "Comentário, 2 de 4: Ligado");
+  CHECK(l.hear(placed(MenuKind::Bonus, 0xc4, "Comentário", 2, 4, "Desligado")) == "Desligado");
+}
+
+TEST_CASE("without a place there is no number") {
+  Listener l;
+  CHECK(l.hear(plain(MenuKind::Main, 0xac, "Novo jogo")) == "Menu principal. Novo jogo");
+}
+
+TEST_CASE("the same button at a new place is spoken again") {
+  Listener l;
+  l.hear(placed(MenuKind::Pause, 0xb4, "Sair", 5, 5));
+  CHECK(l.hear(placed(MenuKind::Pause, 0xb4, "Sair", 7, 7)) == "Sair, 7 de 7");
+}
+
+TEST_CASE("a button is said again on demand, without the menu's name") {
+  Listener l;
+  const auto exit = placed(MenuKind::Main, 0xb4, "Sair", 5, 5);
+  CHECK(l.hear(exit) == "Menu principal. Sair, 5 de 5");
+  CHECK(l.hear(exit) == "");
+  l.speech.again();
+  CHECK(l.hear(exit) == "Sair, 5 de 5");
+  CHECK(l.hear(exit) == "");
+}

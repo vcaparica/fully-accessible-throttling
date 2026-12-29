@@ -34,7 +34,8 @@ Alles geht über die Tastatur. Die Tasten und Töne des Mods werden hier erklär
 
 1. Die Dialoge der Figuren werden in der Textsprache vorgelesen, die im Spiel gewählt ist, und auch alles, was der Mod selbst sagt, kommt in dieser Sprache. Wenn du sie während des Spiels änderst, zieht der Mod mit. Wähle für die Stimme deines Screenreaders dieselbe Sprache.
 2. Alle Menüs werden vorgelesen, während du dich mit den Pfeiltasten bewegst: Hauptmenü und Pausenmenü, Einstellungen mit ihren Werten, Speicherplätze mit Ort, Datum und Uhrzeit, Fragen mit ihren Schaltflächen, So wird gespielt, die Steuerung, die Bonusmenüs und die Jukebox. Enter wählt aus, Escape geht zurück; das sind die Tasten des Spiels selbst.
-3. F2 schaltet das Vorlesen der Dialoge an und aus. Der Mod merkt sich deine Wahl.
+3. Im Hauptmenü, im Pausenmenü, in Hilfe und Optionen und in Bonus sind die Schaltflächen eine einzige Liste: Pfeil hoch und Pfeil runter gehen durch sie, und jede Schaltfläche wird mit ihrem Platz vorgelesen, wie in „Neues Spiel, 1 von 5“. Die Liste hört an beiden Enden auf, und Pfeil links und rechts tun dort nichts.
+4. F2 schaltet das Vorlesen der Dialoge an und aus. Der Mod merkt sich deine Wahl.
 
 ### Tasten zum Erkunden
 

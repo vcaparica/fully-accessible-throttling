@@ -28,6 +28,7 @@
 #include "game/keys.h"
 #include "game/live_memory.h"
 #include "game/menu_reader.h"
+#include "game/menu_walk.h"
 #include "game/probe.h"
 #include "derby_scene.h"
 #include "ride_sounds.h"
@@ -513,6 +514,7 @@ void run_mod(const std::filesystem::path& game, const std::filesystem::path& a11
       if (menu_was_open && !menu) speech_cut(Priority::Menu);
       menu_was_open = menu.has_value();
       puzzles.update(state, menu.has_value(), exploring.update(menu.has_value(), memory, puzzles.now(state)));
+      if (take_menu_repeat()) menu_speech.again();
       if (auto text = menu_speech.update(menu, language.game_words, language.words, GetTickCount64()))
         say(Priority::Menu, *text);
       // The game stands still until its question is answered.

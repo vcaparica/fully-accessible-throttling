@@ -27,6 +27,7 @@ struct MenuItem {
   int id;
   Phrase label, value, extra;
   std::vector<MenuLine> body;
+  int place = 0, of = 0;  // where it stands in a menu that is one list, counted from 1; 0 where the menu is none
   bool operator==(const MenuItem&) const = default;
 };
 
@@ -34,6 +35,7 @@ struct MenuItem {
 class MenuSpeech {
  public:
   std::optional<std::string> update(const std::optional<MenuItem>& item, const UiText& game, const ModText& own, int64_t now_ms);
+  void again() { said_.reset(); }  // the highlighted item is said once more, without the menu's name
 
  private:
   std::optional<MenuItem> seen_, said_;
