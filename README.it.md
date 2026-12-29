@@ -53,6 +53,8 @@ Valgono solo quando puoi andare in giro. Durante le scene di intermezzo ogni tas
 
 Il mod nomina ciò che si può vedere e non dà indizi. Quando una cosa è scelta ma non è più lì, lo dice. Il mouse funziona come sempre.
 
+Ai piedi della torre della benzina, il gioco ha un tempo tutto suo: circa 10 secondi da quando scatta un allarme. Il mod lo dice quando succede. Puoi riprovare tutte le volte che vuoi.
+
 ### In strada
 
 L'avversario è sempre alla destra di Ben.

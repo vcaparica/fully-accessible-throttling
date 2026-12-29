@@ -53,6 +53,8 @@ Elles ne comptent que lorsque vous pouvez vous déplacer. Pendant les cinématiq
 
 Le mod nomme ce qui se voit et ne donne aucun indice. Quand une chose est choisie mais n'est plus là, il le dit. La souris fonctionne comme toujours.
 
+Au pied du gazomètre, le jeu a son propre chronomètre : environ 10 secondes à partir du moment où une alarme se déclenche. Le mod le dit quand cela arrive. Vous pouvez réessayer autant de fois que vous voulez.
+
 ### Sur la route
 
 L'adversaire est toujours à la droite de Ben.

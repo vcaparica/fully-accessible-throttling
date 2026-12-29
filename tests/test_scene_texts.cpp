@@ -32,3 +32,7 @@ TEST_CASE("every film is described in every language") {
 TEST_CASE("all languages describe the same moments") {
   for (const char* file : kFiles) CHECK_MESSAGE(events(file, true) == events("scenes.en.txt", true), file);
 }
+
+TEST_CASE("the alarm at the gas tower, which is only a sound, is told in every language") {
+  for (const char* file : kFiles) CHECK_MESSAGE(events(file, false).contains("flag.33"), file);
+}

@@ -124,6 +124,7 @@ constexpr struct {
 constexpr struct {
   int room, flag, id, x, y, width, height;
 } kStandingPlaces[] = {{23, 40, 23159, 137, 128, 56, 11}, {25, -1, 25168, 104, 112, 46, 16}, {76, -1, 76013, 27, 230, 20, 43}};
+constexpr int kTowerYard = 76, kTowerAlarm = 33;  // the flag is set when Ben touches the ladder, and cleared when he is caught
 constexpr int kTurnstile = 297, kInTurnstile = 135;  // its floor is behind its foot
 constexpr int kTrailer = 23, kPlatformWorks = 40, kPlatform = 23159;
 constexpr int kStadium = 56, kChasingCar = 2, kWallParts = 374, kWallBurning = 376, kOnRoof = 299, kPanic = 204, kStadiumThings = 56000;

@@ -172,6 +172,7 @@ room.18-29.0 = Une plate-forme descend de l'atelier, avec Mo et la moto.
 voice.2E1ECEC.5500 = Miranda monte dans une voiture bleue derrière la maison et s'en va.
 
 # Le gazomètre et la casse
+flag.33.0 = Une alarme se déclenche.
 room.76-20.1000 = Un hovercraft de police avec des projecteurs vole vers la tour.
 room.78-26.0 = Ben s'enfuit par la porte, sous les tirs.
 voice.18DDE20.2800 = L'hovercraft se pose au pied de la tour.

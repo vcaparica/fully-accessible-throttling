@@ -172,6 +172,7 @@ room.18-29.0 = Da oficina desce uma plataforma, com Mo e a moto.
 voice.2E1ECEC.5500 = Miranda entra num carro azul, atrás da casa, e vai embora.
 
 # A torre de gasolina e o ferro-velho
+flag.33.0 = Um alarme dispara.
 room.76-20.1000 = Um hovercraft da polícia, com holofotes, voa para a torre.
 room.78-26.0 = Ben foge pelo portão, debaixo de tiros.
 voice.18DDE20.2800 = O hovercraft pousa ao pé da torre.

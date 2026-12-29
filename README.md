@@ -59,6 +59,8 @@ They count only while you can walk about. During cutscenes every key is the game
 
 The mod names what can be seen and gives no hints. When something is chosen but is no longer there, it says so. A mouse still works as always.
 
+At the foot of the gas tower, the game has a clock of its own: about 10 seconds from the moment an alarm goes off. The mod says when it does. You can try again as often as you like.
+
 ### On the road
 
 The opponent is always on Ben's right.
@@ -239,6 +241,8 @@ Elas só valem enquanto você pode andar pelo lugar. Durante as cenas do filme, 
 9. Ponto pula uma fala e Backspace pula uma cena. São teclas do próprio jogo, e o mod para de falar o que você pulou.
 
 O mod dá nome ao que se vê e não dá dicas. Quando o que você escolheu não está mais lá, ele avisa. O mouse continua funcionando como sempre.
+
+Ao pé da torre de gasolina, o jogo tem um tempo próprio: uns 10 segundos a partir do momento em que um alarme dispara. O mod avisa quando isso acontece. Você pode tentar quantas vezes quiser.
 
 ### Na estrada
 

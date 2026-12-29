@@ -172,6 +172,7 @@ room.18-29.0 = A platform comes down from the workshop, with Mo and the bike.
 voice.2E1ECEC.5500 = Miranda gets into a blue car behind the house and drives away.
 
 # The gas tower and the junkyard
+flag.33.0 = An alarm goes off.
 room.76-20.1000 = A police hovercraft with searchlights flies to the tower.
 room.78-26.0 = Ben flees through the gate, under fire.
 voice.18DDE20.2800 = The hovercraft lands at the foot of the tower.

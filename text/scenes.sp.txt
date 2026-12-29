@@ -172,6 +172,7 @@ room.18-29.0 = Del taller baja una plataforma, con Mo y la moto.
 voice.2E1ECEC.5500 = Miranda sube a un coche azul detrás de la casa y se va.
 
 # La torre de combustible y el desguace
+flag.33.0 = Salta una alarma.
 room.76-20.1000 = Un aerodeslizador de la policía, con focos, vuela hacia la torre.
 room.78-26.0 = Ben huye por la puerta, entre disparos.
 voice.18DDE20.2800 = El aerodeslizador aterriza al pie de la torre.

@@ -53,6 +53,8 @@ Sie gelten nur, solange du herumgehen kannst. In Zwischensequenzen gehört jede 
 
 Der Mod benennt, was zu sehen ist, und gibt keine Hinweise. Wenn etwas gewählt, aber nicht mehr da ist, sagt er es. Eine Maus funktioniert weiterhin wie immer.
 
+Am Fuß des Benzinturms gibt das Spiel selbst eine Zeit vor: etwa 10 Sekunden von dem Moment an, in dem ein Alarm losgeht. Der Mod sagt, wann es so weit ist. Du kannst es so oft versuchen, wie du willst.
+
 ### Auf der Straße
 
 Der Gegner ist immer rechts von Ben.

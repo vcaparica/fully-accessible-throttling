@@ -172,6 +172,7 @@ room.18-29.0 = Von der Werkstatt kommt eine Plattform herunter, mit Mo und dem B
 voice.2E1ECEC.5500 = Miranda steigt hinter dem Haus in ein blaues Auto und fährt weg.
 
 # Der Benzinturm und der Schrottplatz
+flag.33.0 = Ein Alarm geht los.
 room.76-20.1000 = Ein Hoverauto der Polizei mit Suchscheinwerfern fliegt zum Turm.
 room.78-26.0 = Ben flieht unter Beschuss durch das Tor.
 voice.18DDE20.2800 = Das Hoverauto landet am Fuß des Turms.

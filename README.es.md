@@ -53,6 +53,8 @@ Solo valen mientras puedes andar por el lugar. Durante las escenas, todas las te
 
 El mod nombra lo que se puede ver y no da pistas. Si algo está elegido pero ya no está allí, lo dice. El ratón sigue funcionando como siempre.
 
+Al pie de la torre de combustible, el juego marca su propio tiempo: unos 10 segundos desde el momento en que salta una alarma. El mod avisa cuando ocurre. Puedes volver a intentarlo cuantas veces quieras.
+
 ### En la carretera
 
 El rival está siempre a la derecha de Ben.

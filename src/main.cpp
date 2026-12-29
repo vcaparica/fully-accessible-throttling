@@ -272,6 +272,10 @@ class Scenes {
     if (const int seen = room_ == addr::kInsideCar ? state.var(addr::kSeenInCar).value_or(0) : 0; seen != in_car_ && (in_car_ = seen)) {
       describer_.event(std::format("car.{}", seen), now);
     }
+    // The alarm at the gas tower is a siren and nothing else.
+    if (const bool alarm = state.flag(addr::kTowerAlarm).value_or(false); alarm != alarm_ && (alarm_ = alarm) && room_ == addr::kTowerYard) {
+      describer_.event(std::format("flag.{}", addr::kTowerAlarm), now);
+    }
     for (const auto& raw : spoken.lines) {
       const RawLine line = parse_line(raw);
       describer_.voice(letters_in(words_.line(raw)), now);
@@ -290,7 +294,7 @@ class Scenes {
   DrawnWatch drawn_;
   ControlWatch control_;
   int room_ = 0, in_car_ = 0, part_ = 0;
-  bool in_film_ = false, f4_was_down_ = false;
+  bool in_film_ = false, f4_was_down_ = false, alarm_ = false;
 };
 
 // The names in the opening film, at the end of the game, and in the menu.

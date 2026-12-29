@@ -172,6 +172,7 @@ room.18-29.0 = Dall'officina scende una piattaforma, con Mo e la moto.
 voice.2E1ECEC.5500 = Miranda sale su un'auto blu dietro la casa e parte.
 
 # La torre della benzina e il rottamaio
+flag.33.0 = Scatta un allarme.
 room.76-20.1000 = Un hovercraft della polizia con i riflettori vola verso la torre.
 room.78-26.0 = Ben fugge dal cancello, sotto gli spari.
 voice.18DDE20.2800 = L'hovercraft atterra ai piedi della torre.

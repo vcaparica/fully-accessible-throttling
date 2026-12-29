@@ -72,7 +72,7 @@ def main():
     bad += not_everywhere(rooms)
     scenes = {lang: own("scenes.%s.txt" % lang) for lang in check_scenes.LANGUAGES}
     bad += not_everywhere(scenes)
-    bad += ["%s is not an event and a time" % n for n in scenes["pt"] if not re.fullmatch(r"(film\.\w+|voice\.[0-9A-F]+|room\.\d+-\d+|car\.\d|thing\.\d+|road\.\d+|scene\.\d+|names\.end)\.(\d+|short)", n)]
+    bad += ["%s is not an event and a time" % n for n in scenes["pt"] if not re.fullmatch(r"(film\.\w+|voice\.[0-9A-F]+|room\.\d+-\d+|car\.\d|thing\.\d+|road\.\d+|scene\.\d+|flag\.\d+|names\.end)\.(\d+|short)", n)]
     for room in sorted({room for (room, _), o in objects.all_objects().items() if o["arrow"]} - RIDING):
         bad += ["room %d has no %s" % (room, part) for part in ("name", "text") if "%d.%s" % (room, part) not in rooms["pt"]]
     print("\n".join(bad + ["%d without a name" % len(bad)]))

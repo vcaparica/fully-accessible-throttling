@@ -14,6 +14,7 @@
 //   thing.NUMBER    the room begins to show it   room.0-69      the game's screen saver
 //   scene.ROOM      the controls are taken from the player in this room
 //   names.end       "The End", after all the names at the end of the game
+//   flag.NUMBER     the game sets this flag: something that is only heard, such as the alarm at the gas tower
 //   road.PART       a part of a ride begins, by its number in the program: docs/findings/2026-12-road-and-fights.md
 // event.short is what is said, at once, when the event was seen before. Without it, a film is told only as far as it was
 // not told yet, until a new game begins; everything else is told again, for it answers what the player does.
