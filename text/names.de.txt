@@ -10,6 +10,8 @@
 119 = Foto
 153 = Dietrich
 155 = Fleisch
+176 = Melonweed, Ausgang
+177 = Melonweed, Ausgang
 179 = Vorhängeschloss
 240 = Ausgang nach vorn
 249 = Schutzbrille

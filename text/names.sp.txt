@@ -10,6 +10,8 @@
 119 = Foto
 153 = Ganzúa
 155 = Carne
+176 = Melonweed, salida
+177 = Melonweed, salida
 179 = Candado
 240 = Salida hacia el frente
 249 = Gafas

@@ -10,6 +10,8 @@
 119 = Foto
 153 = Gazua
 155 = Carne
+176 = Melonweed, saída
+177 = Melonweed, saída
 179 = Cadeado
 240 = Saída para a frente
 249 = Óculos de proteção

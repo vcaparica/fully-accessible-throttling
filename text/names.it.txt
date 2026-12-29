@@ -10,6 +10,8 @@
 119 = Foto
 153 = Gancio
 155 = Carne
+176 = Melonweed, uscita
+177 = Melonweed, uscita
 179 = Lucchetto
 240 = Uscita sul davanti
 249 = Occhialini

@@ -10,6 +10,8 @@
 119 = Picture
 153 = Lockpick
 155 = Meat
+176 = Melonweed, exit
+177 = Melonweed, exit
 179 = Padlock
 240 = Exit towards the front
 249 = Goggles

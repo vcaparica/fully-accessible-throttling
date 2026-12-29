@@ -10,6 +10,8 @@
 119 = Photo
 153 = Passe
 155 = Viande
+176 = Melonweed, sortie
+177 = Melonweed, sortie
 179 = Cadenas
 240 = Sortie vers l'avant
 249 = Lunettes
