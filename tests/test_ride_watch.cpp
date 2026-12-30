@@ -1,4 +1,4 @@
-#include "scenes/ride_watch.h"
+﻿#include "scenes/ride_watch.h"
 
 #include "doctest.h"
 
@@ -335,4 +335,163 @@ TEST_CASE("a fight that ends by itself is not a skipped one") {
   early.update(beside(4, 1), {}, 0, true);
   early.update(beside(4, 1), {}, 100);
   CHECK(early.update(riding(), {}, 9000).empty());
+}
+
+namespace {
+RideSigns road(RoadEdges e = {40, 280}) { return {.edges = e}; }
+
+Ride at(int x) {
+  Ride r = riding();
+  r.ben_x = x;
+  return r;
+}
+}  // namespace
+
+TEST_CASE("coming near an edge is told once, with its side") {
+  RideWatch w;
+  CHECK(w.update(at(160), road(), 0).empty());
+  CHECK(w.update(at(180), road(), 10).empty());
+  CHECK(w.update(at(181), road(), 20) == std::vector<RideNews>{{Priority::Warning, "edge.near_right"}});
+  CHECK(w.update(at(250), road(), 30).empty());
+  CHECK(w.update(at(279), road(), 40).empty());
+  RideWatch left;
+  left.update(at(160), road(), 0);
+  CHECK(left.update(at(140), road(), 5).empty());
+  CHECK(keys(left.update(at(139), road(), 10)) == Keys{"edge.near_left"});
+}
+
+TEST_CASE("an edge is told again only after Ben has been 120 away from it") {
+  RideWatch w;
+  w.update(at(160), road(), 0);
+  CHECK(keys(w.update(at(181), road(), 10)) == Keys{"edge.near_right"});
+  CHECK(w.update(at(161), road(), 20).empty());
+  CHECK(w.update(at(181), road(), 30).empty());
+  CHECK(w.update(at(160), road(), 40).empty());
+  CHECK(keys(w.update(at(181), road(), 50)) == Keys{"edge.near_right"});
+}
+
+TEST_CASE("leaving the road is told once, and again only after Ben has been 20 inside") {
+  RideWatch w;
+  w.update(at(160), road(), 0);
+  w.update(at(250), road(), 10);
+  CHECK(keys(w.update(at(281), road(), 20)) == Keys{"edge.off_right"});
+  CHECK(w.update(at(300), road(), 30).empty());
+  CHECK(w.update(at(270), road(), 40).empty());
+  CHECK(w.update(at(281), road(), 50).empty());
+  CHECK(w.update(at(261), road(), 52).empty());
+  CHECK(w.update(at(281), road(), 54).empty());
+  CHECK(w.update(at(260), road(), 60).empty());
+  CHECK(keys(w.update(at(281), road(), 70)) == Keys{"edge.off_right"});
+  RideWatch left;
+  left.update(at(160), road(), 0);
+  CHECK(keys(left.update(at(39), road(), 10)) == Keys{"edge.off_left"});
+}
+
+TEST_CASE("off the road at once says only that") {
+  RideWatch w;
+  w.update(at(160), road(), 0);
+  CHECK(keys(w.update(at(281), road(), 10)) == Keys{"edge.off_right"});
+  CHECK(w.update(at(270), road(), 20).empty());
+}
+
+TEST_CASE("where the road has no edges nothing is told, and edges that come back after 1500 ms are news") {
+  RideWatch w;
+  CHECK(w.update(at(300), {}, 0).empty());
+  CHECK(keys(w.update(at(250), road(), 10)) == Keys{"edge.near_right"});
+  CHECK(w.update(at(250), {}, 20).empty());
+  CHECK(keys(w.update(at(250), road(), 1510)) == Keys{"edge.near_right"});
+}
+
+TEST_CASE("edges that are away for a moment are the same edges") {
+  RideWatch w;
+  CHECK(keys(w.update(at(250), road(), 0)) == Keys{"edge.near_right"});
+  CHECK(w.update(at(250), {}, 100).empty());
+  CHECK(w.update(at(250), road(), 1499).empty());
+  CHECK(w.update(at(281), {}, 1600).empty());
+  CHECK(keys(w.update(at(281), road(), 1700)) == Keys{"edge.off_right"});
+  CHECK(w.update(at(281), {}, 1800).empty());
+  CHECK(w.update(at(281), road(), 2000).empty());
+}
+
+TEST_CASE("after a menu the edge is told anew at once") {
+  RideWatch w;
+  CHECK(keys(w.update(at(250), road(), 0)) == Keys{"edge.near_right"});
+  w.forget_edges();
+  CHECK(w.update(at(250), {}, 10).empty());
+  CHECK(keys(w.update(at(250), road(), 20)) == Keys{"edge.near_right"});
+}
+
+TEST_CASE("between two near edges the nearer one is told, and the other when it becomes the nearer") {
+  RideWatch w;
+  CHECK(keys(w.update(at(145), road({100, 200}), 0)) == Keys{"edge.near_left"});
+  CHECK(w.update(at(146), road({100, 200}), 10).empty());
+  CHECK(keys(w.update(at(151), road({100, 200}), 20)) == Keys{"edge.near_right"});
+  CHECK(w.update(at(149), road({100, 200}), 30).empty());
+  CHECK(w.update(at(151), road({100, 200}), 40).empty());
+}
+
+TEST_CASE("in the very middle the spoken edge is the one D names") {
+  RideWatch w;
+  RideSigns s = road({100, 200});
+  CHECK(keys(w.update(at(150), s, 0)) == Keys{"edge.near_right"});
+  CHECK(w.now(at(150)).back() == "edge.right");
+}
+
+TEST_CASE("the edge comes before a way told at the same moment") {
+  RideWatch w;
+  w.update(at(160), road(), 0);
+  RideSigns s = icons({7});
+  s.edges = RoadEdges{40, 280};
+  CHECK(keys(w.update(at(250), s, 10)) == Keys{"edge.near_right", "way.highway"});
+}
+
+TEST_CASE("a warning the edge line cuts is said again behind it, for 2500 ms") {
+  RideSigns s = icons({7});
+  s.edges = RoadEdges{40, 280};
+  RideWatch w;
+  CHECK(keys(w.update(at(160), s, 0)) == Keys{"way.highway"});
+  CHECK(w.update(at(160), s, 900).empty());
+  CHECK(w.update(at(160), s, 1800).empty());
+  CHECK(keys(w.update(at(250), s, 2499)) == Keys{"edge.near_right", "way.highway"});
+  RideWatch late;
+  late.update(at(160), s, 0);
+  late.update(at(160), s, 900);
+  late.update(at(160), s, 1800);
+  CHECK(keys(late.update(at(250), s, 2500)) == Keys{"edge.near_right"});
+}
+
+TEST_CASE("a way whose sign is gone is not said again behind the edge") {
+  RideSigns s = icons({7});
+  s.edges = RoadEdges{40, 280};
+  RideWatch w;
+  CHECK(keys(w.update(at(160), s, 0)) == Keys{"way.highway"});
+  CHECK(keys(w.update(at(250), road(), 500)) == Keys{"edge.near_right"});
+}
+
+TEST_CASE("a way cut twice is said again twice, each time once") {
+  RideSigns s = icons({7});
+  s.edges = RoadEdges{40, 280};
+  RideWatch w;
+  w.update(at(160), s, 0);
+  CHECK(keys(w.update(at(250), s, 900)) == Keys{"edge.near_right", "way.highway"});
+  CHECK(w.update(at(250), s, 1800).empty());
+  CHECK(keys(w.update(at(281), s, 2700)) == Keys{"edge.off_right", "way.highway"});
+}
+
+TEST_CASE("a trick is not said again behind the edge") {
+  RideWatch w;
+  Ride r = beside(7, 1);
+  r.ben_x = 160;
+  w.update(r, road(), 0);
+  r.foe_action = 0x5a;
+  CHECK(keys(w.update(r, road(), 100)) == Keys{"trick.oil"});
+  r.ben_x = 250;
+  CHECK(keys(w.update(r, road(), 600)) == Keys{"edge.near_right"});
+}
+
+TEST_CASE("after the ride the edges start anew") {
+  RideWatch w;
+  w.update(at(250), road(), 0);
+  w.update(std::nullopt, {}, 10);
+  CHECK(keys(w.update(at(250), road(), 20)) == Keys{"edge.near_right"});
 }

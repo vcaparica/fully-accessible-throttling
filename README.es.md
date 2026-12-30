@@ -60,7 +60,7 @@ Al pie de la torre de combustible, el juego marca su propio tiempo: unos 10 segu
 El rival está siempre a la derecha de Ben.
 
 1. Un tono claro y continuo a la derecha: el rival está al alcance del arma que Ben lleva en la mano. Cada arma tiene su propio alcance. Cuando el tono se detiene, el rival está demasiado lejos o demasiado cerca.
-2. Un sonido grave y áspero a la izquierda o a la derecha: Ben está cerca de ese borde de la carretera. Cuanto más cerca, más fuerte. Cuando se vuelve más agudo, está fuera de la carretera y se está haciendo daño. Gira hacia el otro lado. En la carretera de la vieja mina, cada curva empuja a Ben hacia fuera.
+2. Un sonido grave y áspero a la izquierda o a la derecha: Ben está cerca de ese borde de la carretera. Cuanto más cerca, más fuerte. Un poco antes de que empiece el sonido, el mod dice "Borde izquierdo." o "Borde derecho.", para que el lado se sepa también con un solo oído o un solo altavoz. Cuando el sonido se vuelve más agudo, está fuera de la carretera y se está haciendo daño, y el mod dice "Fuera de la carretera" con el lado. Gira hacia el otro lado. En la carretera de la vieja mina, cada curva empuja a Ben hacia fuera.
 3. Las flechas izquierda y derecha conducen. Intro golpea, y toma una salida mientras su señal está a la vista. Una señal dura unos dos segundos y medio y se anuncia al momento, con su lado.
 4. Tabulador pasa al arma siguiente, y el mod dice cuál es. En la carretera de la vieja mina, cuando ya tienes las gafas Cavefish, Tabulador las pone y las quita.
 5. D dice quién va al lado, si está al alcance, el arma en la mano, las salidas que hay en ese momento y el borde, si está cerca. Cuando el rival va al lado pero fuera de alcance, dice si está demasiado lejos o demasiado cerca.

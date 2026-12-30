@@ -66,7 +66,7 @@ At the foot of the gas tower, the game has a clock of its own: about 10 seconds 
 The opponent is always on Ben's right.
 
 1. A clear, steady tone on the right: the opponent is within reach of the weapon in Ben's hand. Each weapon has its own reach. When the tone stops, the opponent is too far or too near.
-2. A low, rough sound on the left or on the right: Ben is near that edge of the road. The nearer, the louder. When it gets higher, he is off the road and being hurt. Steer to the other side. On the Old Mine Road every curve pulls Ben outwards.
+2. A low, rough sound on the left or on the right: Ben is near that edge of the road. The nearer, the louder. A moment before the sound starts, the mod says "Left edge." or "Right edge.", so the side is also known with one ear or one loudspeaker. When the sound gets higher, he is off the road and being hurt, and the mod says "Off the road" with the side. Steer to the other side. On the Old Mine Road every curve pulls Ben outwards.
 3. Left and Right arrows steer. Enter strikes, and takes an exit while its sign is there. A sign stays for about two and a half seconds and is announced at once, with its side.
 4. Tab takes the next weapon, and the mod says which. On the Old Mine Road, once you have the Cavefish goggles, Tab puts them on and takes them off.
 5. D tells who is alongside, whether they are within reach, the weapon in hand, the exits there now, and the edge if it is near. When the opponent is alongside but out of reach, it says whether they are too far or too near.
@@ -249,7 +249,7 @@ Ao pé da torre de gasolina, o jogo tem um tempo próprio: uns 10 segundos a par
 O adversário está sempre à direita de Ben.
 
 1. Um tom claro e contínuo à direita: o adversário está ao alcance da arma que Ben tem na mão. Cada arma tem o seu alcance. Quando o tom para, o adversário está longe demais ou perto demais.
-2. Um som grave e áspero à esquerda ou à direita: Ben está perto daquela beira da estrada. Quanto mais perto, mais alto. Quando fica mais agudo, ele está fora da estrada e se machucando. Vire para o outro lado. Na Estrada da Mina Velha, toda curva puxa Ben para fora.
+2. Um som grave e áspero à esquerda ou à direita: Ben está perto daquela beira da estrada. Quanto mais perto, mais alto. Um pouco antes de o som começar, o mod diz "Beira esquerda." ou "Beira direita.", para que o lado também se saiba com um ouvido só ou um alto-falante só. Quando o som fica mais agudo, ele está fora da estrada e se machucando, e o mod diz "Fora da estrada" com o lado. Vire para o outro lado. Na Estrada da Mina Velha, toda curva puxa Ben para fora.
 3. As setas esquerda e direita viram a moto. Enter golpeia, e pega uma saída enquanto a placa dela aparece. Uma placa fica uns dois segundos e meio e é anunciada na hora, com o lado.
 4. Tab passa para a próxima arma, e o mod diz qual é. Na Estrada da Mina Velha, depois que você tem os óculos dos Cavefish, Tab os coloca e tira.
 5. D diz quem está ao lado, se está ao alcance, a arma na mão, as saídas do momento e a beira, se estiver perto. Quando o adversário está ao lado, mas fora de alcance, diz se ele está longe demais ou perto demais.

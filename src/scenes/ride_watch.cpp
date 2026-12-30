@@ -68,6 +68,7 @@ std::vector<RideNews> RideWatch::update(const std::optional<Ride>& ride, const R
   weapon(*ride, now_ms, news);
   ways(signs, now_ms, news);
   tricks(*ride, news);
+  edges(*ride, signs, now_ms, news);
   return news;
 }
 
@@ -116,6 +117,48 @@ void RideWatch::tricks(const Ride& ride, std::vector<RideNews>& news) {
     head_up_ = up;
     news.push_back({Priority::Warning, up ? "trick.head_up" : "trick.head_down"});
   }
+}
+
+void RideWatch::forget_edges() {
+  for (int s : {0, 1}) near_told_[s] = off_told_[s] = false;
+}
+
+// Said without being asked, because a sound on one side tells nothing to one ear.
+void RideWatch::edges(const Ride& ride, const RideSigns& signs, int64_t now_ms, std::vector<RideNews>& news) {
+  // kNear is farther out than where the edge sound starts (kHeardFrom in core/edge.cpp, 60): in the game Ben
+  // left the road less than a second after 60, too soon to hear a side and steer.
+  constexpr int kNear = 100, kAway = 120, kBackOn = 20;
+  constexpr int64_t kGone = 1500;  // edges away for less are the same edges: between two films the game may give none
+  constexpr int64_t kCut = 2500;   // a warning drops the one being said; a way this young may not have been heard to its end
+  constexpr const char* kSide[] = {"left", "right"};
+  for (const auto& n : news)
+    if (n.key.starts_with("way.")) way_said_[n.key] = now_ms;
+  if (!signs.edges) return;
+  if (edges_seen_ && now_ms - *edges_seen_ >= kGone) forget_edges();
+  edges_seen_ = now_ms;
+  const int distance[] = {ride.ben_x - signs.edges->left, signs.edges->right - ride.ben_x};
+  for (int s : {0, 1}) {
+    if (distance[s] >= kAway) near_told_[s] = false;
+    if (distance[s] >= kBackOn) off_told_[s] = false;
+  }
+  const int nearer = distance[0] < distance[1] ? 0 : 1;  // as the key D
+  std::string key;
+  if (distance[nearer] < 0) {
+    near_told_[nearer] = true;  // coming back on the road is not coming near
+    if (!std::exchange(off_told_[nearer], true)) key = std::string("edge.off_") + kSide[nearer];
+  } else if (distance[nearer] < kNear && !std::exchange(near_told_[nearer], true)) {
+    key = std::string("edge.near_") + kSide[nearer];
+  }
+  if (key.empty()) return;
+  // The ways still shown that this line cuts are said again behind it; what is told in this pass comes last.
+  std::vector<RideNews> first{{Priority::Warning, key}};
+  for (const Sign& sign : signs_shown(signs)) {
+    const auto said = way_said_.find(sign.key);
+    if (said == way_said_.end() || said->second == now_ms || now_ms - said->second >= kCut) continue;
+    first.push_back({Priority::Warning, sign.key});
+    said->second = now_ms;
+  }
+  news.insert(news.begin(), first.begin(), first.end());
 }
 
 bool RideWatch::goggles_key(const Ride& ride) const { return signs_.icons.contains(kGogglesIcon) || ride.part == kGogglesPart; }

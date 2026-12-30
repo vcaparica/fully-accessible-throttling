@@ -60,7 +60,7 @@ Au pied du gazomètre, le jeu a son propre chronomètre : environ 10 secondes à
 L'adversaire est toujours à la droite de Ben.
 
 1. Un son clair et continu à droite : l'adversaire est à portée de l'arme que Ben a en main. Chaque arme a sa propre portée. Quand le son s'arrête, l'adversaire est trop loin ou trop près.
-2. Un son grave et rugueux à gauche ou à droite : Ben est près de ce bord de la route. Plus il est près, plus le son est fort. Quand le son devient plus aigu, Ben est hors de la route et se blesse. Dirigez-vous de l'autre côté. Sur la route de la Vieille Mine, chaque virage tire Ben vers l'extérieur.
+2. Un son grave et rugueux à gauche ou à droite : Ben est près de ce bord de la route. Plus il est près, plus le son est fort. Un peu avant que le son commence, le mod dit « Bord gauche. » ou « Bord droit. » : ainsi, le côté se sait aussi avec une seule oreille ou un seul haut-parleur. Quand le son devient plus aigu, Ben est hors de la route et se blesse, et le mod dit « Hors de la route » avec le côté. Dirigez-vous de l'autre côté. Sur la route de la Vieille Mine, chaque virage tire Ben vers l'extérieur.
 3. Les flèches gauche et droite dirigent la moto. Entrée frappe, et prend une sortie tant que son panneau est là. Un panneau reste environ deux secondes et demie et il est annoncé aussitôt, avec son côté.
 4. Tab prend l'arme suivante, et le mod dit laquelle. Sur la route de la Vieille Mine, une fois que vous avez les lunettes des Caverneux, Tab les met et les retire.
 5. D dit qui est à côté, s'il est à portée, l'arme en main, les sorties présentes à ce moment, et le bord s'il est proche. Quand l'adversaire est à côté mais hors de portée, la touche dit s'il est trop loin ou trop près.

@@ -60,7 +60,7 @@ Ai piedi della torre della benzina, il gioco ha un tempo tutto suo: circa 10 sec
 L'avversario è sempre alla destra di Ben.
 
 1. Un tono chiaro e continuo a destra: l'avversario è a portata dell'arma che Ben ha in mano. Ogni arma ha la sua portata. Quando il tono si ferma, l'avversario è troppo lontano o troppo vicino.
-2. Un suono basso e ruvido a sinistra o a destra: Ben è vicino a quel bordo della strada. Più è vicino, più il suono è forte. Quando diventa più acuto, Ben è fuori strada e si sta facendo male. Sterza dall'altra parte. Sulla Strada della vecchia miniera ogni curva tira Ben verso l'esterno.
+2. Un suono basso e ruvido a sinistra o a destra: Ben è vicino a quel bordo della strada. Più è vicino, più il suono è forte. Poco prima che il suono cominci, il mod dice "Bordo sinistro." o "Bordo destro.", così il lato si capisce anche con un solo orecchio o un solo altoparlante. Quando il suono diventa più acuto, Ben è fuori strada e si sta facendo male, e il mod dice "Fuori strada" con il lato. Sterza dall'altra parte. Sulla Strada della vecchia miniera ogni curva tira Ben verso l'esterno.
 3. Le frecce sinistra e destra sterzano. Invio colpisce, e prende un'uscita finché c'è il suo cartello. Un cartello resta per circa due secondi e mezzo e viene annunciato subito, con il lato.
 4. Tab passa all'arma successiva, e il mod dice quale. Sulla Strada della vecchia miniera, quando hai gli occhialini dei Cavefish, Tab li mette e li toglie.
 5. D dice chi c'è di fianco, se è a portata, l'arma in mano, le uscite presenti in quel momento, e il bordo se è vicino. Quando l'avversario è di fianco ma fuori portata, dice se è troppo lontano o troppo vicino.

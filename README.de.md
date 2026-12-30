@@ -60,7 +60,7 @@ Am Fuß des Benzinturms gibt das Spiel selbst eine Zeit vor: etwa 10 Sekunden vo
 Der Gegner ist immer rechts von Ben.
 
 1. Ein klarer, gleichmäßiger Ton rechts: Der Gegner ist in Reichweite der Waffe, die Ben in der Hand hat. Jede Waffe hat ihre eigene Reichweite. Wenn der Ton aufhört, ist der Gegner zu weit weg oder zu nah.
-2. Ein tiefer, rauer Ton links oder rechts: Ben ist nah an diesem Rand der Straße. Je näher, desto lauter. Wenn der Ton höher wird, ist Ben von der Straße ab und nimmt Schaden. Lenke zur anderen Seite. Auf der Old Mine Road zieht jede Kurve Ben nach außen.
+2. Ein tiefer, rauer Ton links oder rechts: Ben ist nah an diesem Rand der Straße. Je näher, desto lauter. Kurz bevor der Ton beginnt, sagt der Mod "Linker Rand." oder "Rechter Rand.", damit die Seite auch mit nur einem Ohr oder einem Lautsprecher klar ist. Wenn der Ton höher wird, ist Ben von der Straße ab und nimmt Schaden, und der Mod sagt "Links von der Straße ab." oder "Rechts von der Straße ab.". Lenke zur anderen Seite. Auf der Old Mine Road zieht jede Kurve Ben nach außen.
 3. Pfeil links und rechts lenken. Enter schlägt zu und nimmt eine Ausfahrt, solange ihr Schild da ist. Ein Schild bleibt etwa zweieinhalb Sekunden und wird sofort angesagt, mit seiner Seite.
 4. Tab nimmt die nächste Waffe, und der Mod sagt, welche. Sobald du die Cavefish-Brille hast, setzt Tab sie auf der Old Mine Road auf und ab.
 5. D sagt, wer neben Ben fährt, ob er in Reichweite ist, welche Waffe Ben in der Hand hat, welche Ausfahrten es gerade gibt, und den Rand, wenn er nah ist. Wenn der Gegner neben Ben fährt, aber außer Reichweite ist, sagt es, ob er zu weit weg oder zu nah ist.

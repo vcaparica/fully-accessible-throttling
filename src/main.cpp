@@ -195,10 +195,12 @@ class Riding {
 
   void update(const GameState& state, bool menu_open, int loudness) {
     const auto ride = state.ride();
-    const auto signs = take_ride_signs();
+    auto signs = take_ride_signs();
+    const bool front = game_is_in_front();
+    if (!front || menu_open) signs.edges.reset(), ride_watch_.forget_edges();  // no edge is heard or told then
     const auto fight = ride ? ride->fight : std::nullopt;
     const auto news = fight_watch_.update(fight);
-    const auto told = ride_watch_.update(ride, signs, GetTickCount64(), game_is_in_front() && GetAsyncKeyState(VK_BACK) < 0);
+    const auto told = ride_watch_.update(ride, signs, GetTickCount64(), front && GetAsyncKeyState(VK_BACK) < 0);
     // A warning drops the one before it, so what comes at one moment is one line.
     std::string warning;
     for (const auto& n : told) {
@@ -209,7 +211,6 @@ class Riding {
     if (news.rider && !warning.empty()) warning = words_.words.get(news.rider) + " " + warning;
     else if (news.rider) say(Priority::Event, words_.words.get(news.rider));
     if (!warning.empty()) say(Priority::Warning, warning);
-    const bool front = game_is_in_front();
     const bool d_down = GetAsyncKeyState('D') < 0;
     if (d_down && !std::exchange(d_was_down_, d_down) && ride && front && !menu_open) {
       std::string text;
@@ -222,7 +223,7 @@ class Riding {
     if (tab_down && !tab_was_down_ && ride && front && !menu_open && ride_watch_.goggles_key(*ride)) press_right_button();
     tab_was_down_ = tab_down;
     const bool reach = ride && sound_wanted(fight_watch_.in_reach(), can_strike(fight, ride->part), front, menu_open);
-    const auto edge = ride && front && !menu_open ? edge_cue(signs.edges, ride->ben_x) : EdgeCue{};
+    const auto edge = ride ? edge_cue(signs.edges, ride->ben_x) : EdgeCue{};
     if (reach != was_reach_) log_line(std::format("reach sound {} distance {}", reach, fight ? fight->foe.x - fight->ben.x : 0));
     if (edge.off != was_off_) log_line(std::format("off the road {} at {}", edge.off, ride ? ride->ben_x : 0));
     was_reach_ = reach, was_off_ = edge.off;
